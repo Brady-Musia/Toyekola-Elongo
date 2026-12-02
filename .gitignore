@@ -1,0 +1,8 @@
+# Fichiers système / éditeur
+Thumbs.db
+.DS_Store
+desktop.ini
+*.tmp
+*.bak
+.vscode/
+.claude/

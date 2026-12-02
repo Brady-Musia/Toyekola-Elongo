@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Toyekola Elongo</title>
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css?v=70">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main>
+
+  <!-- ===== SECTIONS 1 + 2 — CONTACTEZ-NOUS / ENVOYEZ-NOUS UN MESSAGE =====
+       Textes : document six pages (page 6). Adresse physique et statut d'enregistrement retirés. -->
+  <!-- ===== BANDEAU PHOTO (hero bas) avec le titre — même présentation que les autres pages =====
+       Image déjà présente sur le site (learningOutside2.jpeg : échange autour d'une table ; chemin relatif à la feuille de style). -->
+  <section class="page-hero" style="--bg-photo:url('../img/learningOutside2.jpeg')">
+    <div class="container">
+      <h1>Contactez-nous</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+
+      <!-- Section 1 — Contactez-nous (remplace « Contactez notre équipe éducative ») ; le titre est dans le bandeau -->
+      <div>
+        <p class="muted">Vous avez une question, une proposition de collaboration ou souhaitez en savoir davantage sur Toyekola Elongo ? N’hésitez pas à nous contacter. Nous serons heureux d’échanger avec vous.</p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <div>
+              <strong>E-mails</strong><br>
+              <a href="mailto:info@toyekolaelongo.org">info@toyekolaelongo.org</a><br>
+              <a href="mailto:toyekolaelokgo@gmail.com">toyekolaelokgo@gmail.com</a>
+            </div>
+          </li>
+          <li>
+            <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span>
+            <div><strong>Téléphone / WhatsApp</strong><br>+243 991 696 235</div>
+          </li>
+          <li>
+            <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>
+            <div>
+              <strong>Instagram</strong><br>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener">Compte officiel</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Section 2 — Envoyez-nous un message
+           Champs conservés : Nom, Adresse e-mail, Sujet, Message. Sujet = liste de 4 choix du document.
+           En local le formulaire n'envoie rien ; sur WordPress = WPForms (vérifier la bonne réception). -->
+      <div class="card form-card form-card--navy">
+        <h2>Envoyez-nous un message</h2>
+        <form class="form" onsubmit="event.preventDefault(); alert('Aperçu local : le formulaire n\'envoie rien.');">
+          <div><label for="nom">Nom *</label><input id="nom" name="nom" type="text" required></div>
+          <div><label for="email">Adresse e-mail *</label><input id="email" name="email" type="email" required></div>
+          <div>
+            <label for="sujet">Sujet</label>
+            <select id="sujet" name="sujet">
+              <option>Demande d’information</option>
+              <option>Collaboration ou partenariat</option>
+              <option>Rejoindre l’équipe</option>
+              <option>Autre demande</option>
+            </select>
+          </div>
+          <div><label for="message">Message *</label><textarea id="message" name="message" required></textarea></div>
+          <div><button class="btn btn--green" type="submit">Envoyer</button></div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3 — RESTONS CONNECTÉS (remplace « Rejoignez la communauté ») =====
+       Liens sociaux (Instagram). Pas de newsletter tant que le service n'est pas opérationnel. -->
+  <!-- Mise en forme : vague décorative en haut, halos aux couleurs du logo, icône Instagram,
+       illustration IA d'élèves (fond transparent) posée en bas de la section.
+       Sur WordPress : bloc Groupe (fond crème) + classe CSS « connect-band » (CSS additionnel) + bloc Image en bas. -->
+  <section class="connect-band">
+    <div class="container connect-band__text">
+      <span class="connect-band__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>
+      <h2>Restons connectés</h2>
+      <p class="muted">Suivez les actualités de Toyekola Elongo, découvrez nos ressources éducatives et restez informés de nos initiatives et activités.</p>
+      <a class="btn mt-2 social-btn" href="https://www.instagram.com/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        Suivez-nous sur Instagram
+      </a>
+    </div>
+    <!-- La bande de pelouse (pelouse-bande.webp, fabriquée à partir de la pelouse de l'illustration)
+         prolonge l'herbe sur toute la largeur, à gauche et à droite de l'image. -->
+    <div class="connect-band__visual">
+      <img class="connect-band__img" src="assets/img/eleves-pelouse.webp" alt="Illustration : des élèves souriants en uniforme scolaire, avec des livres, sur une pelouse" loading="lazy">
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer"></footer>
+<script src="assets/js/main.js?v=70"></script>
+</body>
+</html>

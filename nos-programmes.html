@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nos programmes – Toyekola Elongo</title>
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css?v=70">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main>
+
+  <!-- ===== SECTION 1 — NOTRE APPROCHE ÉCOSYSTÉMIQUE DE L'ÉDUCATION =====
+       Texte : document six pages (page 3, section 1). Schéma simple des acteurs demandé « si possible ». -->
+  <!-- ===== BANDEAU PHOTO (hero bas) avec le titre de la page — même présentation que la page À propos =====
+       Image déjà présente sur le site (STEMoutside.jpeg ; chemin relatif à la feuille de style). -->
+  <section class="page-hero" style="--bg-photo:url('../img/STEMoutside.jpeg')">
+    <div class="container">
+      <h1>Nos programmes</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container approach-stack">
+      <div class="approach-stack__text">
+        <h2>Notre approche écosystémique de l’éducation</h2>
+        <p>À Toyekola Elongo, nous considérons l’école comme un écosystème d’apprentissage dans lequel les enseignants, les élèves, les responsables scolaires, les familles et les communautés jouent des rôles complémentaires.</p>
+        <p class="muted">Nous sommes convaincus que l’amélioration durable de l’éducation nécessite des interventions coordonnées, allant du renforcement des pratiques pédagogiques à l’accompagnement des élèves, en passant par l’amélioration de l’environnement scolaire et l’implication des communautés.</p>
+        <p class="muted">Notre approche repose sur la collaboration, les pratiques fondées sur la recherche, l’adaptation aux réalités locales et le suivi continu des progrès.</p>
+      </div>
+
+      <!-- Schéma des acteurs de l'écosystème (acteurs cités dans le texte).
+           Couleurs : centre = bleu marine du logo ; acteurs = verts et bleus-verts harmonisés avec le vert du logo.
+           Apparition à l'arrivée à l'écran + clic/toucher : le cercle grossit, le lien s'illumine, le programme associé s'affiche au centre.
+           100 % HTML/CSS — sur WordPress : bloc « HTML personnalisé » + CSS additionnel. -->
+      <p class="eco-help">Cliquez ou touchez un cercle : le programme associé s’affiche au centre.</p>
+      <figure class="eco-diagram eco-diagram--big" aria-label="Schéma : l’école au centre, entourée des enseignants, des élèves, des responsables scolaires, des familles et des communautés. Chaque acteur mène au programme qui l’accompagne.">
+        <svg viewBox="0 0 600 600" role="img">
+          <circle class="eco-orbit" cx="300" cy="300" r="212"/>
+          <g class="eco-lines"><line class="eco-line eco-line--ens" x1="300" y1="300" x2="300.0" y2="88.0"/><line class="eco-line eco-line--ele" x1="300" y1="300" x2="501.6" y2="234.5"/><line class="eco-line eco-line--dir" x1="300" y1="300" x2="424.6" y2="471.5"/><line class="eco-line eco-line--fam" x1="300" y1="300" x2="175.4" y2="471.5"/><line class="eco-line eco-line--com" x1="300" y1="300" x2="98.4" y2="234.5"/></g>
+          <g class="eco-center"><g class="eco-center__pop">
+            <a class="eco-node eco-node--centre" href="#programmes" aria-label="L’école — Programme 3 · Amélioration de l’environnement scolaire">
+              <circle class="eco-center__pulse" cx="300" cy="300" r="100"/>
+              <circle class="eco-center__disc" cx="300" cy="300" r="100"/>
+              <g class="eco-center__default">
+                <text class="eco-center__title" x="300" y="304">L’école</text>
+                <text class="eco-center__sub" x="300" y="330">écosystème</text>
+                <text class="eco-center__sub" x="300" y="348">d’apprentissage</text>
+              </g>
+            </a>
+            <!-- Au clic / toucher d'un cercle, le programme associé s'affiche AU CENTRE (2e clic sur le même cercle = aller aux programmes) -->
+              <g class="eco-prog eco-prog--centre" aria-hidden="true"><text class="eco-prog__num" x="300" y="276">Programme 3</text><text class="eco-prog__line" x="300" y="300">Environnement</text><text class="eco-prog__line" x="300" y="320">scolaire</text></g>
+              <g class="eco-prog eco-prog--ens" aria-hidden="true"><text class="eco-prog__num" x="300" y="266">Programme 1</text><text class="eco-prog__line" x="300" y="290">Développement</text><text class="eco-prog__line" x="300" y="310">professionnel</text><text class="eco-prog__line" x="300" y="330">des enseignants</text></g>
+              <g class="eco-prog eco-prog--ele" aria-hidden="true"><text class="eco-prog__num" x="300" y="276">Programme 2</text><text class="eco-prog__line" x="300" y="300">Apprentissage</text><text class="eco-prog__line" x="300" y="320">des élèves</text></g>
+              <g class="eco-prog eco-prog--dir" aria-hidden="true"><text class="eco-prog__num" x="300" y="266">Programme 4</text><text class="eco-prog__line" x="300" y="290">Direction et</text><text class="eco-prog__line" x="300" y="310">administration</text><text class="eco-prog__line" x="300" y="330">scolaire</text></g>
+              <g class="eco-prog eco-prog--fam" aria-hidden="true"><text class="eco-prog__num" x="300" y="266">Programme 5</text><text class="eco-prog__line" x="300" y="290">Engagement des</text><text class="eco-prog__line" x="300" y="310">parents et de</text><text class="eco-prog__line" x="300" y="330">la communauté</text></g>
+              <g class="eco-prog eco-prog--com" aria-hidden="true"><text class="eco-prog__num" x="300" y="266">Programme 5</text><text class="eco-prog__line" x="300" y="290">Engagement des</text><text class="eco-prog__line" x="300" y="310">parents et de</text><text class="eco-prog__line" x="300" y="330">la communauté</text></g>
+          </g></g>
+      <g class="eco-pos" style="--fx:0.0px; --fy:212.0px; --i:0;" transform="translate(300.0 88.0)">
+        <g class="eco-fly"><a class="eco-node eco-node--ens" href="#programmes" aria-label="Enseignants — Programme 1 · Développement professionnel des enseignants">
+          <circle class="eco-node__halo" r="86" fill="#17752F"/>
+          <circle class="eco-node__disc" r="72" fill="#17752F"/>
+          <g class="eco-node__icon" transform="translate(-14 -40) scale(1.17)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><rect x="5" y="4" width="14" height="10" rx="1"/><path d="M9 18l3-4 3 4"/><path d="M8 8h8M8 11h5"/></g>
+          <text class="eco-node__label" x="0" y="24">Enseignants</text>
+        </a></g>
+      </g>
+      <g class="eco-pos" style="--fx:-201.6px; --fy:65.5px; --i:1;" transform="translate(501.6 234.5)">
+        <g class="eco-fly"><a class="eco-node eco-node--ele" href="#programmes" aria-label="Élèves — Programme 2 · Apprentissage des élèves">
+          <circle class="eco-node__halo" r="86" fill="#1D9A45"/>
+          <circle class="eco-node__disc" r="72" fill="#1D9A45"/>
+          <g class="eco-node__icon" transform="translate(-14 -40) scale(1.17)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c3-1.5 6-1.5 10 0v13c-4-1.5-7-1.5-10 0z"/><path d="M22 6c-3-1.5-6-1.5-10 0v13c4-1.5 7-1.5 10 0z"/></g>
+          <text class="eco-node__label" x="0" y="24">Élèves</text>
+        </a></g>
+      </g>
+      <g class="eco-pos" style="--fx:-124.6px; --fy:-171.5px; --i:2;" transform="translate(424.6 471.5)">
+        <g class="eco-fly"><a class="eco-node eco-node--dir" href="#programmes" aria-label="Responsables scolaires — Programme 4 · Renforcement des capacités de la direction et de l’administration scolaire">
+          <circle class="eco-node__halo" r="86" fill="#13607E"/>
+          <circle class="eco-node__disc" r="72" fill="#13607E"/>
+          <g class="eco-node__icon" transform="translate(-14 -46) scale(1.17)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 3v2h6V3"/><path d="M8 11l2 2 4-4"/><path d="M8 17h8"/></g>
+          <text class="eco-node__label" x="0" y="18">Responsables</text><text class="eco-node__label" x="0" y="36">scolaires</text>
+        </a></g>
+      </g>
+      <g class="eco-pos" style="--fx:124.6px; --fy:-171.5px; --i:3;" transform="translate(175.4 471.5)">
+        <g class="eco-fly"><a class="eco-node eco-node--fam" href="#programmes" aria-label="Familles — Programme 5 · Engagement des parents et de la communauté">
+          <circle class="eco-node__halo" r="86" fill="#0E8C7A"/>
+          <circle class="eco-node__disc" r="72" fill="#0E8C7A"/>
+          <g class="eco-node__icon" transform="translate(-14 -40) scale(1.17)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></g>
+          <text class="eco-node__label" x="0" y="24">Familles</text>
+        </a></g>
+      </g>
+      <g class="eco-pos" style="--fx:201.6px; --fy:65.5px; --i:4;" transform="translate(98.4 234.5)">
+        <g class="eco-fly"><a class="eco-node eco-node--com" href="#programmes" aria-label="Communautés — Programme 5 · Engagement des parents et de la communauté">
+          <circle class="eco-node__halo" r="86" fill="#2E7D32"/>
+          <circle class="eco-node__disc" r="72" fill="#2E7D32"/>
+          <g class="eco-node__icon" transform="translate(-14 -40) scale(1.17)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M14.5 14.6c.8-.4 1.6-.6 2.5-.6 2.8 0 5 2.2 5 5"/></g>
+          <text class="eco-node__label" x="0" y="24">Communautés</text>
+        </a></g>
+      </g>
+        </svg>
+
+        <script>
+          /* Lance l'animation d'apparition une seule fois, quand le schéma arrive à l'écran. */
+          (function () {
+            var fig = document.currentScript.closest('.eco-diagram');
+            if (!fig) return;
+            fig.classList.add('eco-anim');
+            /* Téléphone / tablette : 1er toucher = afficher le programme au centre ; 2e toucher sur le même cercle = aller aux programmes. */
+            fig.querySelectorAll('.eco-node').forEach(function (n) {
+              var key = (n.className.baseVal || n.getAttribute('class')).match(/eco-node--(\w+)/)[1];
+              n.addEventListener('click', function (ev) {
+                if (fig.getAttribute('data-active') !== key) { ev.preventDefault(); fig.setAttribute('data-active', key); }
+              });
+            });
+            document.addEventListener('click', function (ev) { if (!fig.contains(ev.target)) fig.removeAttribute('data-active'); });
+            if (!('IntersectionObserver' in window)) { fig.classList.add('is-visible'); return; }
+            var io = new IntersectionObserver(function (entries) {
+              entries.forEach(function (e) {
+                if (e.isIntersecting) { fig.classList.add('is-visible'); io.disconnect(); }
+              });
+            }, { threshold: 0.35 });
+            io.observe(fig);
+          })();
+        </script>
+      </figure>
+    </div>
+
+  </section>
+
+  <!-- ===== NOTRE APPROCHE D'INTERVENTION — vraie section (texte du document Ajout) =====
+       Emplacement choisi par Brady : entre l'approche écosystémique et les programmes ; à valider par la cliente. -->
+  <section class="section section--navy">
+    <div class="container">
+      <h2 class="section--navy__title">Notre approche d’intervention</h2>
+      <div class="grid-2 engagement__grid">
+        <!-- Photo déjà présente sur le site (atelier en classe). -->
+        <div class="img-frame"><img src="assets/img/inClassroom.jpeg" alt="Illustration : atelier pédagogique en classe avec des enseignants et des élèves"></div>
+        <div>
+          <p>Toyekola Elongo privilégie une approche collaborative et progressive, fondée sur l’identification des besoins éducatifs, le développement des compétences professionnelles et l’amélioration continue des pratiques d’enseignement et d’apprentissage.</p>
+          <p>Nos interventions peuvent prendre la forme de formations collectives, en ligne ou en présentiel, d’ateliers pratiques, d’activités pédagogiques et d’échanges professionnels entre enseignants.</p>
+          <p>Nous encourageons également le partage des connaissances, la collaboration entre pairs et la mise en application des compétences acquises, afin de favoriser des améliorations durables dans les pratiques éducatives.</p>
+          <p>Les interventions sont adaptées aux besoins identifiés et aux réalités des écoles partenaires.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2 — NOS PROGRAMMES ÉDUCATIFS =====
+       Introduction : document six pages, formulation des écoles selon l'Ajout.
+       5 programmes : document Ajout (titres, objectifs, projets et activités envisagés, résultats attendus — textes exacts).
+       Visible : objectif ; détail repliable. -->
+  <section class="section" id="programmes">
+    <div class="container">
+      <div class="section__head">
+        <h2>Nos programmes éducatifs</h2>
+        <p class="section__intro">Toyekola Elongo conçoit des programmes éducatifs adaptés aux besoins des écoles en République démocratique du Congo, avec une attention particulière accordée aux écoles vulnérables. Nos interventions visent à renforcer les compétences des enseignants, soutenir les apprentissages des élèves et améliorer les conditions nécessaires à une éducation de qualité.</p>
+        <p class="small muted">Les projets et activités restent évolutifs selon les besoins et les ressources disponibles.</p>
+      </div>
+
+      <!-- Cartes programmes : titre + objectif ; le bouton « Projets et activités envisagés » ouvre la suite
+           (activités + résultats attendus). Textes exacts du document Ajout, aucun texte ajouté.
+           Sur WordPress : bloc « HTML personnalisé » (balises <details> natives, sans JavaScript) + CSS additionnel. -->
+      <div class="pcards">
+        <article class="pcard">
+          <h3 class="pcard__title">Développement professionnel des enseignants</h3>
+          <p class="pcard__kicker">Objectif</p>
+          <p class="pcard__text">Renforcer les connaissances, les compétences et les pratiques professionnelles des enseignants afin d’améliorer la qualité de l’enseignement et de soutenir les apprentissages des élèves, particulièrement en littératie et en numératie.</p>
+          <details class="pcard__more">
+            <summary class="pcard__btn">Projets et activités envisagés<span class="pcard__btn-icon" aria-hidden="true"></span></summary>
+            <div class="pcard__panel">
+              <ul class="pcard__list">
+              <li>Formations sur les méthodes et stratégies d’enseignement de la lecture, de l’écriture et des mathématiques.</li>
+              <li>Formations sur les pratiques pédagogiques actives et centrées sur l’élève.</li>
+              <li>Conception et utilisation de ressources et d’outils pédagogiques adaptés aux besoins des élèves.</li>
+              <li>Identification des niveaux d’apprentissage et utilisation des évaluations diagnostiques et formatives.</li>
+              <li>Développement des compétences numériques des enseignants : Microsoft Word, intelligence artificielle et plateformes de formation en ligne.</li>
+              <li>Formation continue, échanges de pratiques professionnelles et apprentissage entre pairs.</li>
+              <li>Techniques de communication et de participation orale en classe, notamment Accountable Talk.</li>
+              <li>Coaching et accompagnement pédagogique des enseignants : observations des pratiques de classe, rétroactions constructives, accompagnement individualisé et suivi de la mise en application des compétences acquises lors des formations.</li>
+            </ul>
+              <div class="pcard__result">
+                <p class="pcard__kicker">Résultats attendus</p>
+                <p>Des enseignants mieux outillés, bénéficiant d’un accompagnement continu pour concevoir, organiser, dispenser et évaluer des activités pédagogiques adaptées aux besoins d’apprentissage de leurs élèves.</p>
+              </div>
+            </div>
+          </details>
+        </article>
+        <article class="pcard">
+          <h3 class="pcard__title">Apprentissage des élèves</h3>
+          <p class="pcard__kicker">Objectif</p>
+          <p class="pcard__text">Renforcer les compétences fondamentales des élèves en littératie et en numératie à travers des projets éducatifs adaptés à leurs niveaux, à leurs besoins et à leurs contextes d’apprentissage.</p>
+          <details class="pcard__more">
+            <summary class="pcard__btn">Projets et activités envisagés<span class="pcard__btn-icon" aria-hidden="true"></span></summary>
+            <div class="pcard__panel">
+              <ul class="pcard__list">
+              <li>Projets de lecture : clubs de lecture, lecture guidée, découverte des livres et compréhension.</li>
+              <li>Projets d’écriture : production écrite, écriture créative et expression écrite.</li>
+              <li>Projets de numératie : calcul, raisonnement mathématique, résolution de problèmes et manipulation de matériel concret.</li>
+              <li>Projets ludiques : jeux éducatifs, activités interactives, défis et ateliers d’apprentissage par le jeu.</li>
+              <li>Activités de soutien et de remédiation adaptées aux difficultés identifiées.</li>
+            </ul>
+              <div class="pcard__result">
+                <p class="pcard__kicker">Résultats attendus</p>
+                <p>Des élèves développant progressivement leurs compétences en lecture, en écriture et en mathématiques, leur participation et leur autonomie.</p>
+              </div>
+            </div>
+          </details>
+        </article>
+        <article class="pcard">
+          <h3 class="pcard__title">Amélioration de l’environnement scolaire</h3>
+          <p class="pcard__kicker">Objectif</p>
+          <p class="pcard__text">Contribuer à l’amélioration des conditions d’enseignement et d’apprentissage en favorisant l’accès à des ressources pédagogiques et à des environnements scolaires adaptés.</p>
+          <details class="pcard__more">
+            <summary class="pcard__btn">Projets et activités envisagés<span class="pcard__btn-icon" aria-hidden="true"></span></summary>
+            <div class="pcard__panel">
+              <ul class="pcard__list">
+              <li>Développement et mise à disposition de matériels didactiques.</li>
+              <li>Création et aménagement de coins de lecture et de bibliothèques scolaires.</li>
+              <li>Appui à l’organisation et à l’amélioration des espaces d’apprentissage.</li>
+              <li>Promotion de ressources pédagogiques accessibles et adaptées aux réalités des écoles.</li>
+              <li>Initiatives répondant progressivement aux besoins matériels prioritaires des établissements.</li>
+            </ul>
+              <div class="pcard__result">
+                <p class="pcard__kicker">Résultats attendus</p>
+                <p>Des environnements scolaires progressivement mieux adaptés aux besoins pédagogiques des enseignants et des élèves.</p>
+              </div>
+            </div>
+          </details>
+        </article>
+        <article class="pcard">
+          <h3 class="pcard__title">Renforcement des capacités de la direction et de l’administration scolaire</h3>
+          <p class="pcard__kicker">Objectif</p>
+          <p class="pcard__text">Accompagner les responsables scolaires et administratifs dans le développement de leurs compétences en gestion, en organisation et en leadership éducatif afin de soutenir la qualité de l’enseignement et le fonctionnement des établissements.</p>
+          <details class="pcard__more">
+            <summary class="pcard__btn">Projets et activités envisagés<span class="pcard__btn-icon" aria-hidden="true"></span></summary>
+            <div class="pcard__panel">
+              <ul class="pcard__list">
+              <li>Formations en gestion et administration scolaire.</li>
+              <li>Développement des compétences en leadership et coordination pédagogique.</li>
+              <li>Renforcement des compétences en organisation, planification et suivi des activités éducatives.</li>
+              <li>Formation à l’utilisation d’outils administratifs et de gestion.</li>
+              <li>Accompagnement des directions dans le soutien aux enseignants et le suivi des apprentissages.</li>
+            </ul>
+              <div class="pcard__result">
+                <p class="pcard__kicker">Résultats attendus</p>
+                <p>Des responsables scolaires mieux outillés pour assurer la gestion des établissements, soutenir les enseignants et favoriser un environnement propice aux apprentissages.</p>
+              </div>
+            </div>
+          </details>
+        </article>
+        <article class="pcard">
+          <h3 class="pcard__title">Engagement des parents et de la communauté</h3>
+          <p class="pcard__kicker">Objectif</p>
+          <p class="pcard__text">Renforcer la participation des parents et des communautés dans l’accompagnement des apprentissages et le développement d’un environnement éducatif favorable aux enfants.</p>
+          <details class="pcard__more">
+            <summary class="pcard__btn">Projets et activités envisagés<span class="pcard__btn-icon" aria-hidden="true"></span></summary>
+            <div class="pcard__panel">
+              <ul class="pcard__list">
+              <li>Sensibilisation des parents à l’importance de la littératie et de la numératie.</li>
+              <li>Rencontres et échanges entre les écoles et les familles.</li>
+              <li>Promotion des activités de lecture et d’apprentissage à domicile.</li>
+              <li>Mobilisation communautaire autour des initiatives éducatives.</li>
+              <li>Développement de collaborations favorisant l’accompagnement et la réussite scolaire des enfants.</li>
+            </ul>
+              <div class="pcard__result">
+                <p class="pcard__kicker">Résultats attendus</p>
+                <p>Une collaboration renforcée entre les écoles, les familles et les communautés, contribuant à un meilleur accompagnement des apprentissages.</p>
+              </div>
+            </div>
+          </details>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3 — COMMENT SE DÉROULE NOTRE ACCOMPAGNEMENT ? =====
+       Intro et phrase finale : document six pages. 5 étapes : document Ajout, version courte. -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="section__head section__head--center">
+        <h2>Comment se déroule notre accompagnement ?</h2>
+        <p class="section__intro">Nos interventions sont conçues en collaboration avec les écoles partenaires et adaptées à leurs besoins. Elles s’inscrivent dans un processus progressif visant des améliorations durables.</p>
+      </div>
+      <!-- Étapes : photos rondes (images déjà présentes sur le site) à la place des numéros. -->
+      <ol class="steps">
+        <li class="step"><span class="step__photo"><img src="assets/img/learningOutside2.jpeg" alt="" loading="lazy"></span><h3>Prise de contact et présentation</h3><p>Premier échange pour explorer les possibilités de collaboration.</p></li>
+        <li class="step"><span class="step__photo"><img src="assets/img/STEMinside.jpeg" alt="" loading="lazy"></span><h3>Identification des besoins</h3><p>Analyse des besoins et des priorités de l’école.</p></li>
+        <li class="step"><span class="step__photo"><img src="assets/img/learning3.jpeg" alt="" loading="lazy"></span><h3>Planification concertée</h3><p>Définition des objectifs et des interventions adaptées.</p></li>
+        <li class="step"><span class="step__photo"><img src="assets/img/featured-image-3.jpg" alt="" loading="lazy"></span><h3>Mise en œuvre des interventions</h3><p>Formations et activités éducatives en ligne ou en présentiel.</p></li>
+        <li class="step"><span class="step__photo"><img src="assets/img/image-2.jpg" alt="" loading="lazy"></span><h3>Suivi et évaluation</h3><p>Évaluation des progrès et ajustement des interventions.</p></li>
+      </ol>
+      <p class="muted mt-2" style="max-width:46rem;margin-inline:auto;text-align:center">Notre accompagnement s’inscrit dans une démarche progressive, adaptée aux besoins des écoles partenaires, avec un suivi régulier et une évaluation des progrès réalisés.</p>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4 — VOTRE ÉCOLE SOUHAITE ÊTRE ACCOMPAGNÉE ? (nouvel ajout validé) ===== -->
+  <!-- Bandeau bleu marine du logo, titre vert, illustration IA d'une écolière (fond transparent) à droite, qui dépasse en haut.
+       Même construction que le bandeau « Apprenons ensemble » de l'Accueil. -->
+  <section class="section section--cta-kid">
+    <div class="container">
+      <div class="cta-kid cta-kid--navy">
+        <div class="cta-kid__bg" aria-hidden="true"><img src="assets/img/vagues-cta.svg" alt=""></div>
+        <div class="cta-kid__text">
+          <h2>Votre école souhaite être accompagnée ?</h2>
+          <p>Toyekola Elongo souhaite collaborer avec des écoles désireuses d’améliorer les pratiques pédagogiques, de renforcer les compétences fondamentales de leurs élèves et de développer un environnement favorable à l’apprentissage.</p>
+          <p style="margin-top:.8rem">Chaque collaboration envisagée commence par un échange permettant de mieux comprendre les besoins, les priorités et les réalités de l’établissement, afin d’examiner ensemble les possibilités d’accompagnement.</p>
+          <a class="btn btn--light mt-2" href="contact.html">Échanger avec nous</a>
+        </div>
+        <div class="cta-kid__visual">
+          <img src="assets/img/eleve-livre-vert.webp" alt="Illustration : une écolière souriante lisant un livre vert" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5 — COLLABORER AVEC NOUS =====
+       Remplace « Renforcez l'éducation rurale avec nous » et le bouton « Nos actions ».
+       Invitation aux compétences et au volontariat (pas de contribution financière). -->
+  <section class="section section--cream">
+    <div class="container narrow" style="text-align:center">
+      <h2>Partageons nos connaissances, renforçons nos communautés</h2>
+      <p>Vous êtes enseignant, éducateur, chercheur, formateur, professionnel, étudiant ou simplement une personne désireuse de mettre ses connaissances et ses compétences au service de l’éducation ?</p>
+      <p class="muted">Toyekola Elongo vous invite à rejoindre une communauté de personnes engagées dans le partage des savoirs et l’amélioration des apprentissages.</p>
+      <p class="muted">Que vous souhaitiez partager votre expertise, contribuer à des initiatives éducatives, accompagner des enseignants ou redonner à votre communauté à travers l’éducation, nous sommes ouverts à la collaboration.</p>
+      <p><strong>Ensemble, mettons nos expériences et nos compétences au service des écoles et des élèves qui en ont besoin.</strong></p>
+      <a class="btn mt-2" href="contact.html">Collaborer avec nous</a>
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer"></footer>
+<script src="assets/js/main.js?v=70"></script>
+</body>
+</html>

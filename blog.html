@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog – Toyekola Elongo</title>
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css?v=73">
+</head>
+<body>
+<header id="site-header"></header>
+
+<!-- Blog : fil de publications avec filtres (Tout, Activités, Articles, Photos & vidéos, Témoignages).
+     Les publications ci-dessous sont des exemples (textes entre crochets) à remplacer par de vrais contenus.
+     Sur WordPress : 1 filtre = 1 catégorie d'articles. -->
+
+<main>
+
+  <section class="page-hero" style="--bg-photo:url('../img/featured-image-7.jpg')">
+    <div class="container">
+      <h1>Nos actualités et publications</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__head section__head--center">
+        <p class="section__intro">Retrouvez les activités, les idées, les ressources et les expériences qui font vivre Toyekola Elongo.</p>
+      </div>
+
+      <div class="filters filters--center" role="tablist" aria-label="Filtrer les publications">
+        <button class="filter is-active" data-filter="tout">Tout</button>
+        <button class="filter" data-filter="activites">Activités</button>
+        <button class="filter" data-filter="articles">Articles</button>
+        <button class="filter" data-filter="medias">Photos &amp; vidéos</button>
+        <button class="filter" data-filter="temoignages">Témoignages</button>
+      </div>
+
+      <!-- Publication à la une (la plus récente) -->
+      <a class="post-feature" href="article-exemple.html" data-cat="activites">
+        <div class="post-feature__img"><img src="assets/img/STEMoutside.jpeg" alt=""></div>
+        <div class="post-feature__body">
+          <span class="post-tag post-tag--activites">Activités</span>
+          <h2>Titre de l’activité (exemple)</h2>
+          <p>Ici, un court résumé de l’activité : où elle s’est déroulée, avec qui, et ce que les participants en retiennent. Un clic ouvre l’article complet avec ses photos.</p>
+          <span class="post-meta"><span class="post-meta__avatar"><img src="assets/img/patricia.jpg" alt=""></span>Par [Auteur], [fonction] · [Date]</span>
+          <span class="post-feature__more">Lire la suite →</span>
+        </div>
+      </a>
+
+      <div class="posts-feed posts-feed--demo">
+
+        <a class="post-card2" href="article-exemple.html" data-cat="articles">
+          <div class="post-card2__img"><img src="assets/img/learning3.jpeg" alt=""></div>
+          <div class="post-card2__body">
+            <span class="post-tag post-tag--articles">Articles</span>
+            <h3>Titre d’un article de réflexion (exemple)</h3>
+            <p>Ici, l’introduction d’un article sur une pratique pédagogique, une ressource ou une idée à partager.</p>
+            <span class="post-meta">Par [Auteur] · [Date] · 5 min de lecture</span>
+          </div>
+        </a>
+
+        <a class="post-card2" href="article-exemple.html" data-cat="medias">
+          <div class="post-card2__img post-card2__img--video">
+            <img src="assets/img/engagement-lecture-poster.webp" alt="">
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+          <div class="post-card2__body">
+            <span class="post-tag post-tag--medias">Photos &amp; vidéos</span>
+            <h3>Titre d’une vidéo (exemple)</h3>
+            <p>Ici, une courte vidéo ou une galerie de photos, avec une phrase pour la présenter.</p>
+            <span class="post-meta">[Date] · Vidéo · 1 min</span>
+          </div>
+        </a>
+
+        <a class="post-card2 post-card2--quote" href="article-exemple.html" data-cat="temoignages">
+          <div class="post-card2__body">
+            <span class="post-tag post-tag--temoignages">Témoignages</span>
+            <blockquote>« Ici, les mots d’un enseignant, d’un parent ou d’un partenaire, tels qu’il les a confiés. »</blockquote>
+            <span class="post-meta"><span class="post-meta__avatar post-meta__avatar--empty"></span>[Prénom Nom], [fonction, école]</span>
+          </div>
+        </a>
+
+        <a class="post-card2" href="article-exemple.html" data-cat="activites">
+          <div class="post-card2__img"><img src="assets/img/inClassroom.jpeg" alt=""></div>
+          <div class="post-card2__body">
+            <span class="post-tag post-tag--activites">Activités</span>
+            <h3>Titre d’un atelier (exemple)</h3>
+            <p>Ici, le compte rendu d’un atelier : objectifs, déroulement et premiers retours.</p>
+            <span class="post-meta">Par [Auteur] · [Date]</span>
+          </div>
+        </a>
+
+        <a class="post-card2" href="article-exemple.html" data-cat="medias">
+          <div class="post-card2__img post-card2__gallery">
+            <img src="assets/img/learningOutside2.jpeg" alt="">
+            <img src="assets/img/STEMinside.jpeg" alt="">
+            <img src="assets/img/image-2.jpg" alt="">
+            <span class="post-card2__count">+ 12 photos</span>
+          </div>
+          <div class="post-card2__body">
+            <span class="post-tag post-tag--medias">Photos &amp; vidéos</span>
+            <h3>Titre d’une galerie photos (exemple)</h3>
+            <p>Ici, une série de photos d’une journée, avec une légende pour chacune.</p>
+            <span class="post-meta">[Date] · Galerie</span>
+          </div>
+        </a>
+
+        <a class="post-card2" href="article-exemple.html" data-cat="articles">
+          <div class="post-card2__img"><img src="assets/img/featured-image-0.jpg" alt=""></div>
+          <div class="post-card2__body">
+            <span class="post-tag post-tag--articles">Articles</span>
+            <h3>Titre d’une ressource à télécharger (exemple)</h3>
+            <p>Ici, la présentation d’une fiche, d’un guide ou d’un outil mis à disposition des enseignants.</p>
+            <span class="post-meta">Par [Auteur] · [Date] · Ressource</span>
+          </div>
+        </a>
+
+      </div>
+      <p class="feed-empty muted" hidden>Aucune publication dans cette rubrique pour le moment.</p>
+
+      <nav class="pager" aria-label="Pages">
+        <span class="pager__btn is-current">1</span><a class="pager__btn" href="#">2</a><a class="pager__btn" href="#">3</a><a class="pager__btn pager__btn--next" href="#">Suivant →</a>
+      </nav>
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer"></footer>
+<script src="assets/js/main.js?v=70"></script>
+<script>
+  (function () {
+    var posts = [].slice.call(document.querySelectorAll('[data-cat]'));
+    var empty = document.querySelector('.feed-empty');
+    var buttons = [].slice.call(document.querySelectorAll('.filter'));
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var f = btn.dataset.filter, shown = 0;
+        buttons.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+        posts.forEach(function (p) { var ok = f === 'tout' || p.dataset.cat === f; p.hidden = !ok; if (ok) shown++; });
+        empty.hidden = shown > 0;
+      });
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog – Toyekola Elongo</title>
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css?v=70">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main>
+
+  <!-- ===== BLOG — PROPOSITION 2 : FIL DE PUBLICATIONS AVEC FILTRES =====
+       Titre et texte : document six pages (page 5, proposition 2).
+       Filtres : Tout, Activités, Articles, Photos & vidéos, Témoignages.
+       Un filtre sans publication peut être masqué (réglage HIDE_EMPTY en bas de page) (« catégories encore vides pourront être masquées »).
+       Sur WordPress : 1 filtre = 1 catégorie d'articles. -->
+  <!-- ===== BANDEAU PHOTO (hero bas) avec le titre — même présentation que les autres pages =====
+       Image déjà présente sur le site (featured-image-7.jpg : enfants lisant ensemble ; chemin relatif à la feuille de style). -->
+  <section class="page-hero" style="--bg-photo:url('../img/featured-image-7.jpg')">
+    <div class="container">
+      <h1>Nos actualités et publications</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__head section__head--center">
+        <p class="section__intro">Retrouvez les activités, les idées, les ressources et les expériences qui font vivre Toyekola Elongo.</p>
+      </div>
+
+      <div class="filters filters--center" role="tablist" aria-label="Filtrer les publications">
+        <button class="filter is-active" data-filter="tout">Tout</button>
+        <button class="filter" data-filter="activites">Activités</button>
+        <button class="filter" data-filter="articles">Articles</button>
+        <button class="filter" data-filter="medias">Photos &amp; vidéos</button>
+        <button class="filter" data-filter="temoignages">Témoignages</button>
+      </div>
+
+      <p style="text-align:center"><span class="badge-wip">Publications provisoires — les textes de démonstration seront remplacés au fur et à mesure par des contenus vérifiés.</span></p>
+
+      <!-- Publications : les plus récentes en premier.
+           data-cat = activites | articles | medias | temoignages (vide tant que la catégorie n'est pas attribuée).
+           Les publications existantes gardent leur catégorie actuelle (« Catégorie 1 »…) en attendant. -->
+      <div class="posts-feed">
+
+        <a class="post-card" href="#" data-cat="">
+          <div class="post-card__placeholder"><img src="assets/img/logo.jpeg" alt=""></div>
+          <span class="post-card__cat">Enseignant</span>
+          <h3>Programme d’enseignement ESU</h3>
+          <p>KQFDJFQJ LJDQMLGJLX LJLDJQGMLKJLGJQGJDLMKQJ MQDGJLQKJLKDJG QLKGJQLDKJGLDJGLJQLGJQLGJ?…</p>
+          <span class="post-card__meta">Par Pat187 · 5 septembre 2026</span>
+        </a>
+
+        <a class="post-card" href="#" data-cat="">
+          <img src="assets/img/featured-image-0.jpg" alt="">
+          <span class="post-card__cat">Catégorie 1</span>
+          <h3>Comment améliorer la littératie dans les zones rurales</h3>
+          <p>Voici l’introduction à votre article de blog. Commencez par discuter du thème principal ou du sujet que vous prévoyez d’aborder…</p>
+          <span class="post-card__meta">Par Pat187 · 29 août 2026</span>
+        </a>
+
+        <a class="post-card" href="#" data-cat="">
+          <img src="assets/img/featured-image-1.jpg" alt="">
+          <span class="post-card__cat">Catégorie 2</span>
+          <h3>L’importance de la formation continue des enseignants</h3>
+          <p>Ce paragraphe sert d’introduction à votre article de blog. Commencez par discuter du thème principal ou du sujet…</p>
+          <span class="post-card__meta">Par Pat187 · 28 août 2026</span>
+        </a>
+
+        <a class="post-card" href="#" data-cat="">
+          <img src="assets/img/featured-image-2.jpg" alt="">
+          <span class="post-card__cat">Catégorie 3</span>
+          <h3>Réussir l’engagement communautaire pour le milieu scolaire</h3>
+          <p>Ce paragraphe sert d’introduction à votre article de blog. Commencez par discuter du thème principal ou du sujet…</p>
+          <span class="post-card__meta">Par Pat187 · 27 août 2026</span>
+        </a>
+
+        <a class="post-card" href="#" data-cat="">
+          <img src="assets/img/featured-image-3.jpg" alt="">
+          <span class="post-card__cat">Catégorie 4</span>
+          <h3>Numératie : les clés pour progresser durablement</h3>
+          <p>Ce paragraphe sert d’introduction à votre article de blog. Commencez par discuter du thème principal ou du sujet…</p>
+          <span class="post-card__meta">Par Pat187 · 26 août 2026</span>
+        </a>
+
+        <a class="post-card" href="#" data-cat="">
+          <img src="assets/img/featured-image-5.jpg" alt="">
+          <span class="post-card__cat">Catégorie 2</span>
+          <h3>Le rôle crucial des parents dans la scolarité</h3>
+          <p>Ce paragraphe sert d’introduction à votre article de blog. Commencez par discuter du thème principal ou du sujet…</p>
+          <span class="post-card__meta">Par Pat187 · 24 août 2026</span>
+        </a>
+
+        <a class="post-card" href="#" data-cat="">
+          <img src="assets/img/featured-image-7.jpg" alt="">
+          <span class="post-card__cat">Catégorie 4</span>
+          <h3>Construire un avenir meilleur grâce à l’éducation</h3>
+          <p>Ce paragraphe sert d’introduction à votre article de blog. Commencez par discuter du thème principal ou du sujet…</p>
+          <span class="post-card__meta">Par Pat187 · 22 août 2026</span>
+        </a>
+
+        <!-- MODÈLE DE PUBLICATION (copier au-dessus de la plus récente) :
+        <a class="post-card" href="LIEN" data-cat="activites|articles|medias|temoignages">
+          <img src="assets/img/COUVERTURE.jpg" alt="">
+          <span class="post-card__cat">CATÉGORIE</span>
+          <h3>TITRE</h3>
+          <p>RÉSUMÉ</p>
+          <span class="post-card__meta">Par AUTEUR (fonction / affiliation) · DATE</span>
+        </a>
+        -->
+
+      </div>
+      <p class="feed-empty muted" hidden>Aucune publication dans cette rubrique pour le moment.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer"></footer>
+<script src="assets/js/main.js?v=70"></script>
+<script>
+  // Filtres du fil : masque les filtres vides, filtre les publications au clic.
+  (function () {
+    const posts = [...document.querySelectorAll(".posts-feed .post-card")];
+    const empty = document.querySelector(".feed-empty");
+    const buttons = [...document.querySelectorAll(".filter")];
+    // true = masquer les filtres sans publication (à activer à la mise en ligne si souhaité)
+    // false = les afficher en grisé (pour que la cliente voie la présentation complète)
+    const HIDE_EMPTY = false;
+    buttons.forEach(btn => {
+      const f = btn.dataset.filter;
+      if (f !== "tout" && !posts.some(p => p.dataset.cat === f)) {
+        if (HIDE_EMPTY) btn.hidden = true; else btn.classList.add("is-empty");
+      }
+      btn.addEventListener("click", () => {
+        buttons.forEach(b => b.classList.toggle("is-active", b === btn));
+        let shown = 0;
+        posts.forEach(p => { const ok = f === "tout" || p.dataset.cat === f; p.hidden = !ok; if (ok) shown++; });
+        empty.hidden = shown > 0;
+      });
+    });
+  })();
+</script>
+</body>
+</html>

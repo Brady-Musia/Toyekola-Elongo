@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=70">
+  <link rel="stylesheet" href="assets/css/style.css?v=77">
 </head>
 <body>
 <header id="site-header"></header>
@@ -22,6 +22,19 @@
   <section class="page-hero" style="--bg-photo:url('../img/learningOutside2.jpeg')">
     <div class="container">
       <h1>Contactez-nous</h1>
+    </div>
+  </section>
+
+  <!-- ===== PARTAGEONS NOS CONNAISSANCES (déplacée depuis Nos programmes, demande de la cliente) =====
+       Remplace « Renforcez l'éducation rurale avec nous » et le bouton « Nos actions ».
+       Invitation aux compétences et au volontariat (pas de contribution financière). -->
+  <section class="section section--cream">
+    <div class="container narrow" style="text-align:center">
+      <h2>Partageons nos connaissances, renforçons nos communautés</h2>
+      <p>Vous êtes enseignant, éducateur, chercheur, formateur, professionnel, étudiant ou simplement une personne désireuse de mettre ses connaissances et ses compétences au service de l’éducation ?</p>
+      <p class="muted">Toyekola Elongo vous invite à rejoindre une communauté de personnes engagées dans le partage des savoirs et l’amélioration des apprentissages.</p>
+      <p><strong>Ensemble, mettons nos expériences et nos compétences au service des écoles et des élèves qui en ont besoin.</strong></p>
+      <a class="btn mt-2" href="#formulaire">Collaborer avec nous</a>
     </div>
   </section>
 
@@ -58,7 +71,7 @@
       <!-- Section 2 — Envoyez-nous un message
            Champs conservés : Nom, Adresse e-mail, Sujet, Message. Sujet = liste de 4 choix du document.
            En local le formulaire n'envoie rien ; sur WordPress = WPForms (vérifier la bonne réception). -->
-      <div class="card form-card form-card--navy">
+      <div class="card form-card form-card--navy" id="formulaire">
         <h2>Envoyez-nous un message</h2>
         <form class="form" onsubmit="event.preventDefault(); alert('Aperçu local : le formulaire n\'envoie rien.');">
           <div><label for="nom">Nom *</label><input id="nom" name="nom" type="text" required></div>

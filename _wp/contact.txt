@@ -68,7 +68,14 @@
 <span class="icon-badge"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1"></circle></svg></span>
 <div>
 <strong>Instagram</strong><br/>
-<a href="https://www.instagram.com/" rel="noopener" target="_blank">Compte officiel</a>
+<a href="https://www.instagram.com/toyekolaelongo/" rel="noopener" target="_blank">Compte officiel</a>
+</div>
+</li>
+<li>
+<span class="icon-badge"><svg fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M15 3h-3a4 4 0 0 0-4 4v3H6v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></span>
+<div>
+<strong>Facebook</strong><br/>
+<a href="https://www.facebook.com/share/1A7hLsxyMN/" rel="noopener" target="_blank">Page officielle</a>
 </div>
 </li>
 </ul>
@@ -104,9 +111,16 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
-<a class="btn mt-2 social-btn" href="https://www.instagram.com/" rel="noopener" target="_blank">
+<a class="btn mt-2 social-btn" href="https://www.instagram.com/toyekolaelongo/" rel="noopener" target="_blank">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1"></circle></svg>
         Suivez-nous sur Instagram
+      </a>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<a class="btn mt-2 social-btn" href="https://www.facebook.com/share/1A7hLsxyMN/" rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M15 3h-3a4 4 0 0 0-4 4v3H6v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        Suivez-nous sur Facebook
       </a>
 <!-- /wp:html -->
 </div>

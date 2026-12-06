@@ -1149,3 +1149,9 @@ button.btn { font: inherit; font-weight: 600; cursor: pointer; }
 .facts__why { max-width: 48rem; margin: clamp(2.5rem, 5vw, 4rem) auto 0; text-align: center; }
 .facts__why h3 { color: var(--green-bright); font-size: clamp(1.35rem, 1.1rem + 1vw, 1.8rem); margin-bottom: .8rem; }
 @media (max-width: 900px) { .facts__grid { grid-template-columns: 1fr; } }
+
+/* Contact — boutons Instagram et Facebook côte à côte */
+.social-btn { margin-inline: .3rem; }
+/* Pas de défilement horizontal sur téléphone (bannière cookies, images larges) */
+body { overflow-x: clip; }
+.cookieadmin_law_container { max-width: 100vw; box-sizing: border-box; }

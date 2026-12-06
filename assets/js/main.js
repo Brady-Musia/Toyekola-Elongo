@@ -30,10 +30,11 @@ const CONTACT = {
   phone: "+243 991 696 235",
 };
 
-// Instagram : identifiant officiel à communiquer par la cliente
+// Réseaux sociaux officiels (liens communiqués par la cliente, paramètres de suivi retirés)
 // (Facebook et X retirés : ils pointaient vers les pages d'accueil génériques)
 const SOCIAL = [
-  { label: "Instagram", href: "https://www.instagram.com/" },
+  { label: "Instagram", href: "https://www.instagram.com/toyekolaelongo/", icon: "insta" },
+  { label: "Facebook",  href: "https://www.facebook.com/share/1A7hLsxyMN/", icon: "fb" },
 ];
 
 (function () {
@@ -61,6 +62,7 @@ const SOCIAL = [
   const ICON = {
     mail:  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
     phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>',
+    fb:    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M15 3h-3a4 4 0 0 0-4 4v3H6v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>',
     insta: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
   };
 
@@ -88,7 +90,7 @@ const SOCIAL = [
           </div>
           <div>
             <p class="site-footer__title">Restons connectés</p>
-            <ul class="footer-social">${SOCIAL.map(s => `<li><a href="${s.href}" target="_blank" rel="noopener">${ICON.insta}${s.label}</a></li>`).join("")}</ul>
+            <ul class="footer-social">${SOCIAL.map(s => `<li><a href="${s.href}" target="_blank" rel="noopener">${ICON[s.icon]}${s.label}</a></li>`).join("")}</ul>
           </div>
         </div>
         <div class="site-footer__bottom">

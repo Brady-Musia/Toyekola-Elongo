@@ -23,10 +23,10 @@ const LEGAL_LINKS = [
 ];
 
 // Coordonnées (document de la cliente, page Contact).
-// L'adresse Gmail n'est pas affichée tant que son orthographe n'est pas confirmée.
 const CONTACT = {
   about: "Toyekola Elongo est une initiative éducative à vocation communautaire, engagée pour la littératie et la numératie.",
   email: "info@toyekolaelongo.org",
+  email2: "toyekolaelokgo@gmail.com",
   phone: "+243 991 696 235",
 };
 
@@ -84,7 +84,7 @@ const SOCIAL = [
           <div>
             <p class="site-footer__title">Contact</p>
             <ul class="footer-contact">
-              <li>${ICON.mail}<a href="mailto:${CONTACT.email}">${CONTACT.email}</a></li>
+              <li>${ICON.mail}<span><a href="mailto:${CONTACT.email}">${CONTACT.email}</a><br><a href="mailto:${CONTACT.email2}">${CONTACT.email2}</a></span></li>
               <li>${ICON.phone}<span>${CONTACT.phone}<br><small>Téléphone / WhatsApp</small></span></li>
             </ul>
           </div>

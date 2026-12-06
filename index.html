@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=74">
+  <link rel="stylesheet" href="assets/css/style.css?v=81">
 </head>
 <body>
 <header id="site-header"></header>
@@ -23,7 +23,7 @@
       <div class="hero__content">
         <h1>Renforçons la littératie et la numératie</h1>
         <!-- Sous-titre : proposition, à valider par la cliente -->
-        <p style="font-size:1.25rem;max-width:36rem">Toyekola Elongo œuvre pour que chaque enfant apprenne à lire, à écrire et à compter, avec une attention particulière accordée aux écoles vulnérables en République démocratique du Congo.</p>
+        <p style="font-size:1.25rem;max-width:36rem">Toyekola Elongo œuvre pour que chaque enfant acquière des compétences solides en lecture, en écriture et en calcul, avec une attention particulière accordée aux écoles vulnérables en République démocratique du Congo.</p>
         <a class="btn btn--light mt-2" href="#qui-sommes-nous">Découvrir Toyekola Elongo</a>
       </div>
     </div>
@@ -31,15 +31,63 @@
 
   <!-- ===== 2. QUI SOMMES-NOUS ? (texte déplacé du hero) ===== -->
   <section class="section" id="qui-sommes-nous" style="scroll-margin-top:5rem">
-    <div class="container grid-2">
+    <div class="container grid-2" style="align-items:center">
       <div>
-        <h2>Qui sommes-nous ?</h2>
-        <p>Toyekola Elongo est une initiative éducative à vocation communautaire. Elle œuvre à l’amélioration de la littératie et de la numératie dans les écoles en République démocratique du Congo, avec une attention particulière accordée aux écoles vulnérables.</p>
+        <h2>Découvrons Toyekola Elongo</h2>
+        <p>Toyekola Elongo est une initiative éducative à vocation communautaire. Elle œuvre à l’amélioration de la littératie et de la numératie dans les écoles en République démocratique du Congo.</p>
         <p class="muted">Nous croyons qu’un apprentissage durable repose sur des enseignants formés et accompagnés, un environnement scolaire fonctionnel, une communauté impliquée et un suivi régulier des actions éducatives.</p>
         <p class="muted">«&nbsp;Toyekola Elongo&nbsp;» vient du lingala et signifie «&nbsp;Apprenons ensemble&nbsp;» en français et «&nbsp;Let’s Learn Together&nbsp;» en anglais.</p>
         <p style="font-style:italic;font-weight:700;color:var(--green)">Apprenons ensemble, Enseignons mieux, Transformons nos classes, Impactons nos communautés.</p>
       </div>
-      <div class="img-frame"><img src="assets/img/STEMinside-edited.jpeg" alt=""></div>
+      <!-- Vidéo de présentation (motion design Toyekola_Elongo_motion_v3, compressée pour le web).
+             Avec voix off : lecture au clic (pas de lecture automatique). Sur WordPress : bloc « Vidéo ». -->
+        <div class="img-frame img-frame--video">
+          <video src="assets/img/video-presentation.mp4" poster="assets/img/video-presentation-poster.webp" controls playsinline preload="metadata" aria-label="Vidéo de présentation de Toyekola Elongo"></video>
+        </div>
+    </div>
+  </section>
+
+  <!-- ===== LE SAVIEZ-VOUS ? — constat chiffré (demande de la cliente) =====
+       Placée entre « Découvrons Toyekola Elongo » et « Notre mission » :
+       identité → constat scientifique → mission → vision → interventions.
+       Chiffres choisis par Brady : 97 % / 72,9 % / Plus de 80 % (version de la maquette de la cliente).
+       Sur WordPress : bloc « Groupe » fond bleu marine + 3 colonnes, ou bloc « HTML personnalisé » + CSS additionnel. -->
+  <section class="section section--navy facts">
+    <div class="container">
+      <div class="section__head section__head--center">
+        <h2 class="facts__title">Le saviez-vous ?</h2>
+      </div>
+
+      <div class="facts__grid">
+        <article class="fact">
+          <p class="fact__num">97&nbsp;%</p>
+          <p class="fact__text">En RDC, 97&nbsp;% des enfants, scolarisés ou non, sont estimés incapables de lire et de comprendre un texte simple à l’âge de 10 ans.</p>
+          <p class="fact__source">Source : Banque mondiale et Institut de statistique de l’UNESCO, 2024 — données de 2019.</p>
+          <p class="fact__links"><a class="ext-link" href="https://documents1.worldbank.org/curated/en/099062624142037003/pdf/P179209170d36a0cb19efe1f58f90b4c0a8.pdf" target="_blank" rel="noopener">Consulter le rapport</a><br>
+            Sources : <a class="ext-link" href="https://data360.worldbank.org/en/indicator/WB_EDSTATS_SE_LPV_PRIM" target="_blank" rel="noopener">Banque mondiale</a> · <a class="ext-link" href="https://www.iicba.unesco.org/en/congo-democratic-republic-drc" target="_blank" rel="noopener">UNESCO IICBA</a> · <a class="ext-link" href="https://bti-project.org/en/reports/country-report/COD" target="_blank" rel="noopener">BTI</a></p>
+        </article>
+
+        <article class="fact">
+          <p class="fact__num">72,9&nbsp;%</p>
+          <p class="fact__text">Près de trois élèves sur quatre en RDC n’atteignaient pas le seuil suffisant de compétences en lecture à la fin du cycle primaire en 2019.</p>
+          <p class="fact__source">Source : PASEC 2019 — CONFEMEN.</p>
+          <!-- Lien : rapport PASEC 2019 (le même que pour les mathématiques) ; la cliente doit confirmer le lien exact qu'elle voulait ajouter. -->
+          <p class="fact__links"><a class="ext-link" href="https://www.confemen.org/wp-content/uploads/2022/07/RapportPasec2019_Rev2022_WebOK.pdf" target="_blank" rel="noopener">Consulter la source</a></p>
+        </article>
+
+        <article class="fact">
+          <p class="fact__num">Plus de 80&nbsp;%</p>
+          <p class="fact__text">Plus de huit élèves sur dix en RDC n’atteignent pas le seuil suffisant de compétences en mathématiques à la fin du cycle primaire.</p>
+          <p class="fact__source">Source : PASEC 2019 — CONFEMEN (page 85, tableau 4.8).</p>
+          <p class="fact__links"><a class="ext-link" href="https://www.confemen.org/wp-content/uploads/2022/07/RapportPasec2019_Rev2022_WebOK.pdf" target="_blank" rel="noopener">Consulter le rapport</a><br>
+            Sources : <a class="ext-link" href="https://www.globalpartnership.org/fr/blog/republique-democratique-du-congo-le-chemin-vers-la-transformation-de-leducation" target="_blank" rel="noopener">Partenariat mondial pour l’éducation</a></p>
+        </article>
+      </div>
+
+      <div class="facts__why">
+        <h3>Pourquoi investir dans la littératie et la numératie ?</h3>
+        <p>La lecture, l’écriture et les mathématiques constituent le socle de tout apprentissage. Investir dans la littératie et la numératie, c’est permettre aux élèves d’acquérir les compétences fondamentales nécessaires à la poursuite de leur parcours scolaire, à leur autonomie et à leur participation active à la société.</p>
+      </div>
     </div>
   </section>
 
@@ -55,7 +103,7 @@
           <img class="card__photo" src="https://images.unsplash.com/photo-1473649085228-583485e6e4d7?auto=format&fit=crop&w=1200&q=75" alt="Photo d’illustration : élèves attentifs dans une salle de classe">
           <div class="card__body">
           <h2>Notre mission</h2>
-          <p>Améliorer la littératie et la numératie dans les écoles, avec une attention particulière accordée aux écoles vulnérables, en renforçant le développement professionnel des enseignants, en organisant des activités éducatives avec les élèves, en améliorant l’environnement scolaire, en impliquant les communautés et en assurant un suivi des actions mises en œuvre.</p>
+          <p>Améliorer la littératie et la numératie dans les écoles, avec une attention particulière accordée aux écoles vulnérables, par le développement professionnel des enseignants, l’organisation d’activités éducatives pour les élèves, le soutien à des environnements propices à l’apprentissage, l’implication des communautés et le suivi des actions mises en œuvre.</p>
           </div>
         </div>
         <div class="card card--photo">
@@ -201,7 +249,8 @@
         <div class="cta-kid__bg" aria-hidden="true"><img src="assets/img/vagues-cta.svg" alt=""></div>
         <div class="cta-kid__text">
           <h2>Apprenons ensemble</h2>
-          <p>Vous êtes une école, un enseignant, un professionnel de l’éducation ou simplement intéressé par notre initiative ? Échangeons.</p>
+          <p>Vous êtes une école, un enseignant, un professionnel de l’éducation, une organisation ou vous souhaitez contribuer à notre initiative ?</p>
+          <p style="margin-top:.8rem">Échangeons et construisons ensemble des solutions pour une éducation de qualité.</p>
           <a class="btn btn--light mt-2" href="contact.html">Nous contacter</a>
         </div>
         <div class="cta-kid__visual">

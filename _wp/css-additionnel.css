@@ -5,6 +5,12 @@
    ========================================================= */
 
 /* ---------- Adaptation WordPress ---------- */
+/* Barre d'administration WordPress (visible seulement quand on est connecté) : le menu passe dessous */
+.admin-bar .site-header { top: calc(32px + 1rem); }
+@media (max-width: 782px) { .admin-bar .site-header { top: calc(46px + .5rem); } }
+/* Taille de base et espacement des lettres identiques au site local (le thème les modifie) */
+html { font-size: 100% !important; }
+:where(body, h1, h2, h3, h4, h5, h6, p, a, li):not(.te-z) { letter-spacing: normal; }
 /* Nos pages occupent toute la largeur et gèrent elles-mêmes leurs marges */
 .wp-block-post-content > .te-page, .te-page { margin-block: 0 !important; max-width: none !important; }
 main.wp-block-group { margin: 0 !important; padding: 0 !important; }

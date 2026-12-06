@@ -115,7 +115,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Notre engagement consiste à contribuer à la réduction des difficultés d’apprentissage dans les écoles en République démocratique du Congo, avec une attention particulière accordée aux écoles vulnérables, en favorisant une éducation équitable, inclusive et de qualité.</p>
+<p>Notre engagement consiste à contribuer à la réduction des lacunes dans les apprentissages, en veillant à ce que les élèves terminent le cycle primaire avec de solides connaissances et compétences correspondant aux attentes de leur niveau scolaire. Nous nous engageons également à promouvoir une formation adéquate et un accompagnement continu des enseignants afin d’améliorer la qualité de l’enseignement et de favoriser des acquis durables chez les élèves.</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

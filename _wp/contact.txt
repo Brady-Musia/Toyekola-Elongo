@@ -79,7 +79,7 @@
 <!-- wp:html -->
 <div class="card form-card form-card--navy" id="formulaire">
 <h2>Envoyez-nous un message</h2>
-[wpforms id="NUMERO_DU_FORMULAIRE" title="false"]
+[wpforms id="31" title="false"]
 </div>
 <!-- /wp:html -->
 </div>

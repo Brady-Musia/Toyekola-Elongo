@@ -1,0 +1,333 @@
+<!-- wp:group {"align": "full", "className": "te-main te-page", "layout": {"type": "default"}} -->
+<div class="wp-block-group alignfull te-main te-page">
+<!-- wp:group {"tagName": "section", "className": "page-hero te-s17", "layout": {"type": "default"}} -->
+<section class="wp-block-group page-hero te-s17">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:heading {"level": 1} -->
+<h1 class="wp-block-heading">Nos programmes</h1>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "anchor": "programmes", "className": "section", "layout": {"type": "default"}} -->
+<section id="programmes" class="wp-block-group section">
+<!-- wp:group {"className": "container approach-stack", "layout": {"type": "default"}} -->
+<div class="wp-block-group container approach-stack">
+<!-- wp:group {"className": "approach-stack__text", "layout": {"type": "default"}} -->
+<div class="wp-block-group approach-stack__text">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Nos programmes éducatifs</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Toyekola Elongo conçoit des programmes éducatifs adaptés aux besoins des écoles en République démocratique du Congo, en s’appuyant sur les résultats de la recherche et les données probantes.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "muted"} -->
+<p class="muted">Ces programmes s’inscrivent dans une approche écosystémique de l’éducation et visent l’amélioration durable des apprentissages afin de favoriser l’acquisition effective des connaissances et des compétences par les élèves.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className": "eco-help"} -->
+<p class="eco-help">Cliquez ou touchez un cercle : le programme associé s’affiche au centre.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<figure aria-label="Schéma : la littératie et la numératie au centre, entourées des enseignants, des élèves, des responsables scolaires, de l’environnement scolaire, des parents et des communautés. Chaque cercle mène au programme correspondant." class="eco-diagram eco-diagram--big">
+<svg role="img" viewbox="0 0 600 600">
+<circle class="eco-orbit" cx="300" cy="300" r="212"></circle>
+<g class="eco-lines"><line class="eco-line eco-line--ens" x1="300" x2="300.0" y1="300" y2="88.0"></line><line class="eco-line eco-line--ele" x1="300" x2="501.6" y1="300" y2="234.5"></line><line class="eco-line eco-line--dir" x1="300" x2="424.6" y1="300" y2="471.5"></line><line class="eco-line eco-line--fam" x1="300" x2="175.4" y1="300" y2="471.5"></line><line class="eco-line eco-line--com" x1="300" x2="98.4" y1="300" y2="234.5"></line></g>
+<g class="eco-center"><g class="eco-center__pop">
+<a aria-label="Littératie et numératie — voir le programme sélectionné" class="eco-node eco-node--centre" href="#programmes">
+<circle class="eco-center__pulse" cx="300" cy="300" r="100"></circle>
+<circle class="eco-center__disc" cx="300" cy="300" r="100"></circle>
+<g class="eco-center__default">
+<text class="eco-center__title eco-center__title--2l" x="300" y="294">Littératie et</text>
+<text class="eco-center__title eco-center__title--2l" x="300" y="328">numératie</text>
+</g>
+</a>
+
+<g aria-hidden="true" class="eco-prog eco-prog--ens"><text class="eco-prog__num" x="300" y="266">Programme 1</text><text class="eco-prog__line" x="300" y="290">Développement</text><text class="eco-prog__line" x="300" y="310">professionnel</text><text class="eco-prog__line" x="300" y="330">des enseignants</text></g>
+<g aria-hidden="true" class="eco-prog eco-prog--ele"><text class="eco-prog__num" x="300" y="276">Programme 2</text><text class="eco-prog__line" x="300" y="300">Apprentissage</text><text class="eco-prog__line" x="300" y="320">des élèves</text></g>
+<g aria-hidden="true" class="eco-prog eco-prog--dir"><text class="eco-prog__num" x="300" y="266">Programme 4</text><text class="eco-prog__line" x="300" y="290">Direction et</text><text class="eco-prog__line" x="300" y="310">administration</text><text class="eco-prog__line" x="300" y="330">scolaire</text></g>
+<g aria-hidden="true" class="eco-prog eco-prog--fam"><text class="eco-prog__num" x="300" y="276">Programme 3</text><text class="eco-prog__line" x="300" y="300">Environnement</text><text class="eco-prog__line" x="300" y="320">scolaire</text></g>
+<g aria-hidden="true" class="eco-prog eco-prog--com"><text class="eco-prog__num" x="300" y="266">Programme 5</text><text class="eco-prog__line" x="300" y="290">Engagement des</text><text class="eco-prog__line" x="300" y="310">parents et de</text><text class="eco-prog__line" x="300" y="330">la communauté</text></g>
+</g></g>
+<g class="eco-pos" style="--fx:0.0px; --fy:212.0px; --i:0;" transform="translate(300.0 88.0)">
+<g class="eco-fly"><a aria-label="Enseignants — Programme 1 · Développement professionnel des enseignants" class="eco-node eco-node--ens" href="#prog-1">
+<circle class="eco-node__halo" fill="#17752F" r="86"></circle>
+<circle class="eco-node__disc" fill="#17752F" r="72"></circle>
+<g class="eco-node__icon" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" transform="translate(-14 -40) scale(1.17)"><path d="M3 21h18"></path><rect height="10" rx="1" width="14" x="5" y="4"></rect><path d="M9 18l3-4 3 4"></path><path d="M8 8h8M8 11h5"></path></g>
+<text class="eco-node__label" x="0" y="24">Enseignants</text>
+</a></g>
+</g>
+<g class="eco-pos" style="--fx:-201.6px; --fy:65.5px; --i:1;" transform="translate(501.6 234.5)">
+<g class="eco-fly"><a aria-label="Élèves — Programme 2 · Apprentissage des élèves" class="eco-node eco-node--ele" href="#prog-2">
+<circle class="eco-node__halo" fill="#1D9A45" r="86"></circle>
+<circle class="eco-node__disc" fill="#1D9A45" r="72"></circle>
+<g class="eco-node__icon" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" transform="translate(-14 -40) scale(1.17)"><path d="M2 6c3-1.5 6-1.5 10 0v13c-4-1.5-7-1.5-10 0z"></path><path d="M22 6c-3-1.5-6-1.5-10 0v13c4-1.5 7-1.5 10 0z"></path></g>
+<text class="eco-node__label" x="0" y="24">Élèves</text>
+</a></g>
+</g>
+<g class="eco-pos" style="--fx:-124.6px; --fy:-171.5px; --i:2;" transform="translate(424.6 471.5)">
+<g class="eco-fly"><a aria-label="Responsables scolaires — Programme 4 · Renforcement des capacités de la direction et de l’administration scolaire" class="eco-node eco-node--dir" href="#prog-4">
+<circle class="eco-node__halo" fill="#13607E" r="86"></circle>
+<circle class="eco-node__disc" fill="#13607E" r="72"></circle>
+<g class="eco-node__icon" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" transform="translate(-14 -46) scale(1.17)"><rect height="18" rx="2" width="16" x="4" y="3"></rect><path d="M9 3v2h6V3"></path><path d="M8 11l2 2 4-4"></path><path d="M8 17h8"></path></g>
+<text class="eco-node__label" x="0" y="18">Responsables</text><text class="eco-node__label" x="0" y="36">scolaires</text>
+</a></g>
+</g>
+<g class="eco-pos" style="--fx:124.6px; --fy:-171.5px; --i:3;" transform="translate(175.4 471.5)">
+<g class="eco-fly"><a aria-label="Environnement scolaire — Programme 3 · Amélioration de l’environnement scolaire" class="eco-node eco-node--fam" href="#prog-3">
+<circle class="eco-node__halo" fill="#0E8C7A" r="86"></circle>
+<circle class="eco-node__disc" fill="#0E8C7A" r="72"></circle>
+<g class="eco-node__icon" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" transform="translate(-14 -46) scale(1.17)"><path d="M3 10l9-6 9 6"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></g>
+<text class="eco-node__label" x="0" y="18">Environnement</text><text class="eco-node__label" x="0" y="36">scolaire</text>
+</a></g>
+</g>
+<g class="eco-pos" style="--fx:201.6px; --fy:65.5px; --i:4;" transform="translate(98.4 234.5)">
+<g class="eco-fly"><a aria-label="Parents et communautés — Programme 5 · Engagement des parents et de la communauté" class="eco-node eco-node--com" href="#prog-5">
+<circle class="eco-node__halo" fill="#2E7D32" r="86"></circle>
+<circle class="eco-node__disc" fill="#2E7D32" r="72"></circle>
+<g class="eco-node__icon" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" transform="translate(-14 -46) scale(1.17)"><circle cx="8" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><path d="M14.5 14.6c.8-.4 1.6-.6 2.5-.6 2.8 0 5 2.2 5 5"></path></g>
+<text class="eco-node__label" x="0" y="18">Parents et</text><text class="eco-node__label" x="0" y="36">communautés</text>
+</a></g>
+</g>
+</svg>
+<script>
+          /* Lance l'animation d'apparition une seule fois, quand le schéma arrive à l'écran. */
+          (function () {
+            var fig = document.currentScript.closest('.eco-diagram');
+            if (!fig) return;
+            fig.classList.add('eco-anim');
+            /* 1er clic / toucher = afficher le programme au centre ; clic sur le centre ou 2e clic sur le même cercle = aller à la fiche du programme. */
+            var centre = fig.querySelector('.eco-node--centre');
+            centre.addEventListener('click', function (ev) {
+              var act = fig.getAttribute('data-active');
+              var cible = act && fig.querySelector('.eco-node--' + act);
+              if (cible) centre.setAttribute('href', cible.getAttribute('href')); else ev.preventDefault();
+            });
+            fig.querySelectorAll('.eco-node:not(.eco-node--centre)').forEach(function (n) {
+              var key = (n.className.baseVal || n.getAttribute('class')).match(/eco-node--(\w+)/)[1];
+              n.addEventListener('click', function (ev) {
+                if (fig.getAttribute('data-active') !== key) { ev.preventDefault(); fig.setAttribute('data-active', key); }
+              });
+            });
+            document.addEventListener('click', function (ev) { if (!fig.contains(ev.target)) fig.removeAttribute('data-active'); });
+            if (!('IntersectionObserver' in window)) { fig.classList.add('is-visible'); return; }
+            var io = new IntersectionObserver(function (entries) {
+              entries.forEach(function (e) {
+                if (e.isIntersecting) { fig.classList.add('is-visible'); io.disconnect(); }
+              });
+            }, { threshold: 0.35 });
+            io.observe(fig);
+          })();
+        </script>
+</figure>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "pcards", "layout": {"type": "default"}} -->
+<div class="wp-block-group pcards">
+<!-- wp:group {"tagName": "article", "anchor": "prog-1", "className": "pcard", "layout": {"type": "default"}} -->
+<article id="prog-1" class="wp-block-group pcard">
+<!-- wp:heading {"level": 3, "className": "pcard__title"} -->
+<h3 class="wp-block-heading pcard__title">Développement professionnel des enseignants</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "pcard__kicker"} -->
+<p class="pcard__kicker">Objectif</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "pcard__text"} -->
+<p class="pcard__text">Renforcer les connaissances, les compétences et les pratiques professionnelles des enseignants afin d’améliorer la qualité de l’enseignement et de soutenir les apprentissages des élèves, particulièrement en littératie et en numératie.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "article", "anchor": "prog-2", "className": "pcard", "layout": {"type": "default"}} -->
+<article id="prog-2" class="wp-block-group pcard">
+<!-- wp:heading {"level": 3, "className": "pcard__title"} -->
+<h3 class="wp-block-heading pcard__title">Apprentissage des élèves</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "pcard__kicker"} -->
+<p class="pcard__kicker">Objectif</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "pcard__text"} -->
+<p class="pcard__text">Renforcer les compétences fondamentales des élèves en littératie et en numératie à travers des projets éducatifs adaptés à leurs niveaux, à leurs besoins et à leurs contextes d’apprentissage.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "article", "anchor": "prog-3", "className": "pcard", "layout": {"type": "default"}} -->
+<article id="prog-3" class="wp-block-group pcard">
+<!-- wp:heading {"level": 3, "className": "pcard__title"} -->
+<h3 class="wp-block-heading pcard__title">Amélioration de l’environnement scolaire</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "pcard__kicker"} -->
+<p class="pcard__kicker">Objectif</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "pcard__text"} -->
+<p class="pcard__text">Contribuer à l’amélioration des conditions d’enseignement et d’apprentissage en favorisant l’accès à des ressources pédagogiques et à des environnements scolaires adaptés.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "article", "anchor": "prog-4", "className": "pcard", "layout": {"type": "default"}} -->
+<article id="prog-4" class="wp-block-group pcard">
+<!-- wp:heading {"level": 3, "className": "pcard__title"} -->
+<h3 class="wp-block-heading pcard__title">Renforcement des capacités de la direction et de l’administration scolaire</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "pcard__kicker"} -->
+<p class="pcard__kicker">Objectif</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "pcard__text"} -->
+<p class="pcard__text">Accompagner les responsables scolaires et administratifs dans le développement de leurs compétences en gestion, en organisation et en leadership éducatif afin de soutenir la qualité de l’enseignement et le fonctionnement des établissements.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "article", "anchor": "prog-5", "className": "pcard", "layout": {"type": "default"}} -->
+<article id="prog-5" class="wp-block-group pcard">
+<!-- wp:heading {"level": 3, "className": "pcard__title"} -->
+<h3 class="wp-block-heading pcard__title">Engagement des parents et de la communauté</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "pcard__kicker"} -->
+<p class="pcard__kicker">Objectif</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "pcard__text"} -->
+<p class="pcard__text">Renforcer la participation des parents et des communautés dans l’accompagnement des apprentissages et le développement d’un environnement éducatif favorable aux enfants.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section section--navy", "layout": {"type": "default"}} -->
+<section class="wp-block-group section section--navy">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:heading {"className": "section--navy__title"} -->
+<h2 class="wp-block-heading section--navy__title">Notre approche d’intervention</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"className": "grid-2 engagement__grid", "layout": {"type": "default"}} -->
+<div class="wp-block-group grid-2 engagement__grid">
+<!-- wp:html -->
+<div class="img-frame"><img alt="Illustration : atelier pédagogique en classe avec des enseignants et des élèves" src="https://toyekolaelongo.org/wp-content/uploads/2026/09/inClassroom.jpeg"/></div>
+<!-- /wp:html -->
+
+<!-- wp:group {"layout": {"type": "default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph -->
+<p>Toyekola Elongo privilégie une approche collaborative et progressive, fondée sur l’identification des besoins éducatifs.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Nos interventions peuvent prendre la forme de formations collectives, en ligne ou en présentiel, d’ateliers pratiques, de coaching pédagogique, d’activités éducatives et d’échanges professionnels entre enseignants.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Nous encourageons le partage des connaissances, la collaboration entre pairs, la mise en application des compétences acquises et le suivi des progrès.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Les interventions sont adaptées aux besoins identifiés et aux réalités des écoles partenaires.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section section--cream", "layout": {"type": "default"}} -->
+<section class="wp-block-group section section--cream">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className": "section__head section__head--center", "layout": {"type": "default"}} -->
+<div class="wp-block-group section__head section__head--center">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Comment se déroule notre accompagnement ?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "section__intro"} -->
+<p class="section__intro">Nos interventions sont conçues en collaboration avec les écoles partenaires et adaptées à leurs besoins. Elles s’inscrivent dans un processus progressif visant des améliorations durables.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<ol class="steps">
+<li class="step"><span class="step__photo"><img alt="" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/09/learningOutside2.jpeg"/></span><h3>Prise de contact et présentation</h3><p>Premier échange pour explorer les possibilités de collaboration.</p></li>
+<li class="step"><span class="step__photo"><img alt="" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/09/STEMinside.jpeg"/></span><h3>Identification des besoins</h3><p>Analyse des besoins et des priorités de l’école.</p></li>
+<li class="step"><span class="step__photo"><img alt="" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/09/learning3.jpeg"/></span><h3>Planification concertée</h3><p>Définition des objectifs et des interventions adaptées.</p></li>
+<li class="step"><span class="step__photo"><img alt="" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/08/featured-image-3.jpg"/></span><h3>Mise en œuvre des interventions</h3><p>Formations et activités éducatives en ligne ou en présentiel.</p></li>
+<li class="step"><span class="step__photo"><img alt="" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/09/image-2.jpg"/></span><h3>Suivi et évaluation</h3><p>Évaluation des progrès et ajustement des interventions.</p></li>
+</ol>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section section--cta-kid", "layout": {"type": "default"}} -->
+<section class="wp-block-group section section--cta-kid">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className": "cta-kid cta-kid--navy", "layout": {"type": "default"}} -->
+<div class="wp-block-group cta-kid cta-kid--navy">
+<!-- wp:html -->
+<div aria-hidden="true" class="cta-kid__bg"><img alt="" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/vagues-cta.webp"/></div>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "cta-kid__text", "layout": {"type": "default"}} -->
+<div class="wp-block-group cta-kid__text">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Votre école souhaite être accompagnée ?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Vous souhaitez améliorer les pratiques pédagogiques, renforcer les compétences de vos élèves ou développer un environnement favorable à l’apprentissage ?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "te-s8"} -->
+<p class="te-s8">Échangeons sur vos besoins et les possibilités de collaboration.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<a class="btn btn--light mt-2" href="/contact/">Échanger avec nous</a>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<div class="cta-kid__visual">
+<img alt="Illustration : une écolière souriante lisant un livre vert" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/eleve-livre-vert.webp"/>
+</div>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->

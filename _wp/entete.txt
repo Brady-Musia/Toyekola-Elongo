@@ -1,0 +1,24 @@
+<!-- wp:html -->
+<div class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="/" aria-label="Toyekola Elongo — Accueil"><img src="https://toyekolaelongo.org/wp-content/uploads/2026/12/logo-toyekola-elongo.webp" alt="Toyekola Elongo"></a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Menu principal"><ul>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/a-propos/">À propos</a></li>
+      <li><a href="/nos-programmes/">Nos programmes</a></li>
+      <li><a href="/equipe/">Équipe</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul></nav>
+  </div>
+</div>
+<script>
+(function () {
+  var h = document.currentScript.previousElementSibling, b = h.querySelector('.nav-toggle'), n = h.querySelector('.nav');
+  b.addEventListener('click', function () { var o = n.classList.toggle('is-open'); b.setAttribute('aria-expanded', o); });
+  var here = location.pathname.replace(/\/+$/, '/') ;
+  n.querySelectorAll('a').forEach(function (a) { if (a.getAttribute('href') === here) a.setAttribute('aria-current', 'page'); });
+})();
+</script>
+<!-- /wp:html -->

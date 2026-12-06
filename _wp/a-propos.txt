@@ -1,0 +1,335 @@
+<!-- wp:group {"align": "full", "className": "te-main te-page", "layout": {"type": "default"}} -->
+<div class="wp-block-group alignfull te-main te-page">
+<!-- wp:group {"tagName": "section", "className": "page-hero te-s9", "layout": {"type": "default"}} -->
+<section class="wp-block-group page-hero te-s9">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:heading {"level": 1} -->
+<h1 class="wp-block-heading">À propos de Toyekola Elongo</h1>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section", "layout": {"type": "default"}} -->
+<section class="wp-block-group section">
+<!-- wp:group {"className": "container narrow", "layout": {"type": "default"}} -->
+<div class="wp-block-group container narrow">
+<!-- wp:group {"className": "intro-centered", "layout": {"type": "default"}} -->
+<div class="wp-block-group intro-centered">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Qui sommes-nous ?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Toyekola Elongo est une initiative éducative à vocation communautaire, née de la volonté de contribuer à l’amélioration de la qualité de l’éducation en République démocratique du Congo, particulièrement dans les domaines de la littératie et de la numératie.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Elle place l’apprentissage des élèves au cœur de ses actions et privilégie une démarche collaborative qui mobilise les différents acteurs de l’éducation autour d’un objectif commun : permettre à chaque enfant d’acquérir les connaissances et les compétences nécessaires à son développement et à la poursuite de son parcours scolaire.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "photo-divider te-s10", "layout": {"type": "default"}} -->
+<section class="wp-block-group photo-divider te-s10">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:paragraph {"className": "photo-divider__text"} -->
+<p class="photo-divider__text">« Toyekola Elongo » vient du lingala et signifie « Apprenons ensemble » en français et <span class="text-green-bright">« Let’s Learn Together »</span> en anglais.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section", "layout": {"type": "default"}} -->
+<section class="wp-block-group section">
+<!-- wp:group {"className": "container narrow history-centered", "layout": {"type": "default"}} -->
+<div class="wp-block-group container narrow history-centered">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Notre histoire</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Toyekola Elongo est né d’un parcours personnel et professionnel entre l’Afrique, l’Asie et les États-Unis, ainsi que d’un engagement profond en faveur de l’éducation comme levier de transformation sociale. Formée en management de l’éducation, avec une orientation en leadership et politique éducative, à l’Université normale de la Chine de l’Est à Shanghai, j’ai approfondi mes connaissances en gestion scolaire, en recherche éducative, en supervision et évaluation de l’éducation, ainsi qu’en développement professionnel des enseignants. J’ai conçu des stratégies éducatives pour lutter contre l’analphabétisme dans la commune de Kingabwa à Kinshasa. Cette expérience m’a permis de comprendre que les écarts de niveau prennent racine dès l’école primaire.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>En venant approfondir mes compétences en curriculum, instruction et pédagogie aux États-Unis, j’ai découvert des pratiques pédagogiques structurées, des modèles de développement professionnel efficaces et des outils fondés sur la recherche.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ces connaissances devaient être partagées afin de renforcer les pratiques pédagogiques, soutenir les enseignants dans leur développement professionnel et améliorer durablement les apprentissages des élèves dans les écoles en République démocratique du Congo. Mes expériences auprès des écoles rurales et périurbaines de Kinshasa, avant mon départ pour les États-Unis, ont également nourri cette réflexion. C’est de l’ensemble de ces expériences et de ces connaissances qu’est née l’initiative Toyekola Elongo, aujourd’hui en phase de structuration en vue de son déploiement.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<blockquote class="dynamic">
+<p>Toyekola Elongo reflète cette dynamique :</p>
+<ul>
+<li>J’apprends ici.</li>
+<li>Je partage mes connaissances et mes compétences là-bas.</li>
+<li>Les enseignants se forment, améliorent leurs compétences et apprennent les uns des autres.</li>
+<li>Les élèves apprennent mieux.</li>
+<li>Les administrateurs scolaires développent leurs pratiques.</li>
+<li>La communauté apprend et s’engage.</li>
+<li><strong>Nous apprenons ensemble.</strong></li>
+</ul>
+<span aria-hidden="true" class="dynamic__close">”</span>
+<footer class="dynamic__author">
+<img alt="Patricia Mouboua" src="https://toyekolaelongo.org/wp-content/uploads/2026/08/patricia.jpg"/>
+<span><strong>Patricia Mouboua</strong><br/>Fondatrice &amp; Présidente, Toyekola Elongo</span>
+</footer>
+</blockquote>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section section--cream", "layout": {"type": "default"}} -->
+<section class="wp-block-group section section--cream">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:heading {"className": "engagement__title"} -->
+<h2 class="wp-block-heading engagement__title">Notre engagement pour la littératie et la numératie</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"className": "grid-2 engagement__grid", "layout": {"type": "default"}} -->
+<div class="wp-block-group grid-2 engagement__grid">
+<!-- wp:html -->
+<div class="img-frame video-frame">
+<video aria-label="Vidéo d’illustration : deux élèves lisent un livre ensemble en classe" autoplay="" loop="" muted="" playsinline="" poster="https://toyekolaelongo.org/wp-content/uploads/2026/12/engagement-lecture-poster.webp" preload="metadata" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/engagement-lecture.mp4"></video>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:group {"layout": {"type": "default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph -->
+<p>Chez Toyekola Elongo, nous croyons que chaque enfant, quel que soit son milieu, doit avoir la possibilité d’acquérir les compétences fondamentales en lecture, en écriture et en mathématiques.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Notre engagement consiste à contribuer à la réduction des difficultés d’apprentissage dans les écoles en République démocratique du Congo, avec une attention particulière accordée aux écoles vulnérables, en favorisant une éducation équitable, inclusive et de qualité.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "anchor": "approche-ecosystemique", "className": "section te-s11", "layout": {"type": "default"}} -->
+<section id="approche-ecosystemique" class="wp-block-group section te-s11">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className": "section__head section__head--center", "layout": {"type": "default"}} -->
+<div class="wp-block-group section__head section__head--center">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Notre approche écosystémique de l’éducation</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "section__intro"} -->
+<p class="section__intro">Chez Toyekola Elongo, nous considérons l’école comme un écosystème dans lequel les enseignants, les élèves, les responsables scolaires, les parents et la communauté jouent des rôles complémentaires. Notre approche repose sur des interventions coordonnées, adaptées aux réalités des écoles, pour renforcer durablement la littératie et la numératie.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "grid-5", "layout": {"type": "default"}} -->
+<div class="wp-block-group grid-5">
+<!-- wp:group {"className": "card eco-card eco-card--photo te-s12", "layout": {"type": "default"}} -->
+<div class="wp-block-group card eco-card eco-card--photo te-s12">
+<!-- wp:group {"className": "eco-card__band", "layout": {"type": "default"}} -->
+<div class="wp-block-group eco-card__band">
+<!-- wp:group {"className": "icon-badge", "layout": {"type": "default"}} -->
+<div class="wp-block-group icon-badge">
+<!-- wp:html -->
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M3 21h18"></path><rect height="10" rx="1" width="14" x="5" y="4"></rect><path d="M9 18l3-4 3 4"></path><path d="M8 8h8M8 11h5"></path></svg>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level": 3} -->
+<h3 class="wp-block-heading">Accompagner les enseignants dans leur développement professionnel</h3>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "eco-card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group eco-card__body">
+<!-- wp:paragraph -->
+<p>Toyekola Elongo privilégie des formations pratiques, le coaching pédagogique, les observations en classe et un suivi régulier pour soutenir l’amélioration des pratiques d’enseignement.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "card eco-card eco-card--photo te-s13", "layout": {"type": "default"}} -->
+<div class="wp-block-group card eco-card eco-card--photo te-s13">
+<!-- wp:group {"className": "eco-card__band", "layout": {"type": "default"}} -->
+<div class="wp-block-group eco-card__band">
+<!-- wp:group {"className": "icon-badge", "layout": {"type": "default"}} -->
+<div class="wp-block-group icon-badge">
+<!-- wp:html -->
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M2 6c3-1.5 6-1.5 10 0v13c-4-1.5-7-1.5-10 0z"></path><path d="M22 6c-3-1.5-6-1.5-10 0v13c4-1.5 7-1.5 10 0z"></path></svg>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level": 3} -->
+<h3 class="wp-block-heading">Développer les compétences fondamentales des élèves</h3>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "eco-card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group eco-card__body">
+<!-- wp:paragraph -->
+<p>Nous identifions les difficultés des élèves et proposons des activités ciblées de lecture, d’écriture, de calcul et de résolution de problèmes, adaptées à leurs besoins et à leur rythme d’apprentissage.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "card eco-card eco-card--photo te-s14", "layout": {"type": "default"}} -->
+<div class="wp-block-group card eco-card eco-card--photo te-s14">
+<!-- wp:group {"className": "eco-card__band", "layout": {"type": "default"}} -->
+<div class="wp-block-group eco-card__band">
+<!-- wp:group {"className": "icon-badge", "layout": {"type": "default"}} -->
+<div class="wp-block-group icon-badge">
+<!-- wp:html -->
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M3 10l9-6 9 6"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level": 3} -->
+<h3 class="wp-block-heading">Favoriser un environnement scolaire propice aux apprentissages</h3>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "eco-card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group eco-card__body">
+<!-- wp:paragraph -->
+<p>Nous accompagnons les écoles dans l’identification de leurs besoins matériels et pédagogiques, l’aménagement des espaces d’apprentissage et la mobilisation des ressources nécessaires pour améliorer les conditions d’enseignement et d’apprentissage.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "card eco-card eco-card--photo te-s15", "layout": {"type": "default"}} -->
+<div class="wp-block-group card eco-card eco-card--photo te-s15">
+<!-- wp:group {"className": "eco-card__band", "layout": {"type": "default"}} -->
+<div class="wp-block-group eco-card__band">
+<!-- wp:group {"className": "icon-badge", "layout": {"type": "default"}} -->
+<div class="wp-block-group icon-badge">
+<!-- wp:html -->
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="18" rx="2" width="16" x="4" y="3"></rect><path d="M9 3v2h6V3"></path><path d="M8 11l2 2 4-4"></path><path d="M8 17h8"></path></svg>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level": 3} -->
+<h3 class="wp-block-heading">Soutenir les directions et administrations scolaires</h3>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "eco-card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group eco-card__body">
+<!-- wp:paragraph -->
+<p>Toyekola Elongo encourage le renforcement des capacités des responsables scolaires en matière de gestion, d’organisation, de leadership et de suivi pédagogique, afin de favoriser un fonctionnement scolaire propice à l’amélioration des apprentissages.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "card eco-card eco-card--photo te-s16", "layout": {"type": "default"}} -->
+<div class="wp-block-group card eco-card eco-card--photo te-s16">
+<!-- wp:group {"className": "eco-card__band", "layout": {"type": "default"}} -->
+<div class="wp-block-group eco-card__band">
+<!-- wp:group {"className": "icon-badge", "layout": {"type": "default"}} -->
+<div class="wp-block-group icon-badge">
+<!-- wp:html -->
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="8" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><path d="M14.5 14.6c.8-.4 1.6-.6 2.5-.6 2.8 0 5 2.2 5 5"></path></svg>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level": 3} -->
+<h3 class="wp-block-heading">Renforcer l’engagement des parents et des communautés</h3>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "eco-card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group eco-card__body">
+<!-- wp:paragraph -->
+<p>Nous favorisons le dialogue entre l’école et les familles, sensibilisons les parents à leur rôle dans l’éducation et les encourageons à accompagner les apprentissages de leurs enfants à la maison. Nous encourageons également la collaboration entre les écoles, les acteurs locaux et les membres de la communauté afin d’identifier les défis éducatifs, de mobiliser les ressources disponibles et de soutenir collectivement les initiatives scolaires.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section section--cream books-section", "layout": {"type": "default"}} -->
+<section class="wp-block-group section section--cream books-section">
+<!-- wp:html -->
+<div aria-hidden="true" class="books books--left">
+<span class="book book--pile"><img alt="" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/deco-pile.webp"/></span>
+<span class="book book--abc"><img alt="" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/deco-abc.webp"/></span>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<div aria-hidden="true" class="books books--right">
+<span class="book book--open"><img alt="" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/deco-ouvert.webp"/></span>
+<span class="book book--green"><img alt="" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/deco-livre.webp"/></span>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "container narrow te-s7", "layout": {"type": "default"}} -->
+<div class="wp-block-group container narrow te-s7">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Nos perspectives de développement</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Toyekola Elongo ambitionne d’étendre progressivement ses interventions auprès des écoles en République démocratique du Congo, avec une attention particulière accordée aux écoles vulnérables.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>À travers le développement de partenariats éducatifs, le renforcement du mentorat pédagogique et l’amélioration de l’accès aux ressources d’apprentissage, nous souhaitons accompagner durablement les enseignants et les élèves.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>À plus long terme, nous envisageons également de favoriser les échanges de connaissances et d’expériences entre les écoles congolaises, les professionnels de l’éducation et les réseaux éducatifs internationaux.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<a class="btn mt-2" href="/nos-programmes/">Découvrir nos programmes</a>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->

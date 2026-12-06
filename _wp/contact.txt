@@ -1,0 +1,123 @@
+<!-- wp:group {"align": "full", "className": "te-main te-page", "layout": {"type": "default"}} -->
+<div class="wp-block-group alignfull te-main te-page">
+<!-- wp:group {"tagName": "section", "className": "page-hero te-s21", "layout": {"type": "default"}} -->
+<section class="wp-block-group page-hero te-s21">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:heading {"level": 1} -->
+<h1 class="wp-block-heading">Contactez-nous</h1>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section section--cream", "layout": {"type": "default"}} -->
+<section class="wp-block-group section section--cream">
+<!-- wp:group {"className": "container narrow te-s7", "layout": {"type": "default"}} -->
+<div class="wp-block-group container narrow te-s7">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Partageons nos connaissances, renforçons nos communautés</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Vous êtes enseignant, éducateur, chercheur, formateur, professionnel, étudiant ou simplement une personne désireuse de mettre ses connaissances et ses compétences au service de l’éducation ?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "muted"} -->
+<p class="muted">Toyekola Elongo vous invite à rejoindre une communauté de personnes engagées dans le partage des savoirs et l’amélioration des apprentissages.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Ensemble, mettons nos expériences et nos compétences au service des écoles et des élèves qui en ont besoin.</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<a class="btn mt-2" href="#formulaire">Collaborer avec nous</a>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section", "layout": {"type": "default"}} -->
+<section class="wp-block-group section">
+<!-- wp:group {"className": "container contact-grid", "layout": {"type": "default"}} -->
+<div class="wp-block-group container contact-grid">
+<!-- wp:group {"layout": {"type": "default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className": "muted"} -->
+<p class="muted">Vous avez une question, une proposition de collaboration ou souhaitez en savoir davantage sur Toyekola Elongo ? N’hésitez pas à nous contacter. Nous serons heureux d’échanger avec vous.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<ul class="contact-list">
+<li>
+<span class="icon-badge"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 7l9 6 9-6"></path></svg></span>
+<div>
+<strong>E-mails</strong><br/>
+<a href="mailto:info@toyekolaelongo.org">info@toyekolaelongo.org</a><br/>
+<a href="mailto:toyekolaelokgo@gmail.com">toyekolaelokgo@gmail.com</a>
+</div>
+</li>
+<li>
+<span class="icon-badge"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"></path></svg></span>
+<div><strong>Téléphone / WhatsApp</strong><br/>+243 991 696 235</div>
+</li>
+<li>
+<span class="icon-badge"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1"></circle></svg></span>
+<div>
+<strong>Instagram</strong><br/>
+<a href="https://www.instagram.com/" rel="noopener" target="_blank">Compte officiel</a>
+</div>
+</li>
+</ul>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<div class="card form-card form-card--navy" id="formulaire">
+<h2>Envoyez-nous un message</h2>
+[wpforms id="NUMERO_DU_FORMULAIRE" title="false"]
+</div>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "connect-band", "layout": {"type": "default"}} -->
+<section class="wp-block-group connect-band">
+<!-- wp:group {"className": "container connect-band__text", "layout": {"type": "default"}} -->
+<div class="wp-block-group container connect-band__text">
+<!-- wp:html -->
+<span aria-hidden="true" class="connect-band__icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1"></circle></svg></span>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Restons connectés</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "muted"} -->
+<p class="muted">Suivez les actualités de Toyekola Elongo, découvrez nos ressources éducatives et restez informés de nos initiatives et activités.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<a class="btn mt-2 social-btn" href="https://www.instagram.com/" rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1"></circle></svg>
+        Suivez-nous sur Instagram
+      </a>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<div class="connect-band__visual">
+<img alt="Illustration : des élèves souriants en uniforme scolaire, avec des livres, sur une pelouse" class="connect-band__img" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/eleves-pelouse.webp"/>
+</div>
+<!-- /wp:html -->
+</section>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->

@@ -1,0 +1,469 @@
+<!-- wp:group {"align": "full", "className": "te-main te-page", "layout": {"type": "default"}} -->
+<div class="wp-block-group alignfull te-main te-page">
+<!-- wp:group {"tagName": "section", "className": "hero", "layout": {"type": "default"}} -->
+<section class="wp-block-group hero">
+<!-- wp:html -->
+<img alt="Deux élèves souriants tenant leurs livres dans une salle de classe" class="hero__bg" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/hero-eleves.webp"/>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className": "hero__content", "layout": {"type": "default"}} -->
+<div class="wp-block-group hero__content">
+<!-- wp:heading {"level": 1} -->
+<h1 class="wp-block-heading">Renforçons la littératie et la numératie</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "te-s1"} -->
+<p class="te-s1">Toyekola Elongo œuvre pour que chaque enfant acquière des compétences solides en lecture, en écriture et en calcul, avec une attention particulière accordée aux écoles vulnérables en République démocratique du Congo.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<a class="btn btn--light mt-2" href="#qui-sommes-nous">Découvrir Toyekola Elongo</a>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "anchor": "qui-sommes-nous", "className": "section te-s2", "layout": {"type": "default"}} -->
+<section id="qui-sommes-nous" class="wp-block-group section te-s2">
+<!-- wp:group {"className": "container grid-2 te-s3", "layout": {"type": "default"}} -->
+<div class="wp-block-group container grid-2 te-s3">
+<!-- wp:group {"layout": {"type": "default"}} -->
+<div class="wp-block-group">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Découvrons Toyekola Elongo</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Toyekola Elongo est une initiative éducative à vocation communautaire. Elle œuvre à l’amélioration de la littératie et de la numératie dans les écoles en République démocratique du Congo.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "muted"} -->
+<p class="muted">Nous croyons qu’un apprentissage durable repose sur des enseignants formés et accompagnés, un environnement scolaire fonctionnel, une communauté impliquée et un suivi régulier des actions éducatives.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "muted"} -->
+<p class="muted">« Toyekola Elongo » vient du lingala et signifie « Apprenons ensemble » en français et « Let’s Learn Together » en anglais.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "te-s4"} -->
+<p class="te-s4">Apprenons ensemble, Enseignons mieux, Transformons nos classes, Impactons nos communautés.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<div class="img-frame img-frame--video">
+<video aria-label="Vidéo de présentation de Toyekola Elongo" controls="" playsinline="" poster="https://toyekolaelongo.org/wp-content/uploads/2026/12/video-presentation-poster.webp" preload="metadata" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/video-presentation.mp4"></video>
+</div>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section section--navy facts", "layout": {"type": "default"}} -->
+<section class="wp-block-group section section--navy facts">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className": "section__head section__head--center", "layout": {"type": "default"}} -->
+<div class="wp-block-group section__head section__head--center">
+<!-- wp:heading {"className": "facts__title"} -->
+<h2 class="wp-block-heading facts__title">Le saviez-vous ?</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "facts__grid", "layout": {"type": "default"}} -->
+<div class="wp-block-group facts__grid">
+<!-- wp:group {"tagName": "article", "className": "fact", "layout": {"type": "default"}} -->
+<article class="wp-block-group fact">
+<!-- wp:paragraph {"className": "fact__num"} -->
+<p class="fact__num">97 %</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "fact__text"} -->
+<p class="fact__text">En RDC, 97 % des enfants, scolarisés ou non, sont estimés incapables de lire et de comprendre un texte simple à l’âge de 10 ans.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "fact__source"} -->
+<p class="fact__source">Source : Banque mondiale et Institut de statistique de l’UNESCO, 2024 — données de 2019.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "fact__links"} -->
+<p class="fact__links"><a class="ext-link" href="https://documents1.worldbank.org/curated/en/099062624142037003/pdf/P179209170d36a0cb19efe1f58f90b4c0a8.pdf" rel="noopener" target="_blank">Consulter le rapport</a><br/>
+            Sources : <a class="ext-link" href="https://data360.worldbank.org/en/indicator/WB_EDSTATS_SE_LPV_PRIM" rel="noopener" target="_blank">Banque mondiale</a> · <a class="ext-link" href="https://www.iicba.unesco.org/en/congo-democratic-republic-drc" rel="noopener" target="_blank">UNESCO IICBA</a> · <a class="ext-link" href="https://bti-project.org/en/reports/country-report/COD" rel="noopener" target="_blank">BTI</a></p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "article", "className": "fact", "layout": {"type": "default"}} -->
+<article class="wp-block-group fact">
+<!-- wp:paragraph {"className": "fact__num"} -->
+<p class="fact__num">72,9 %</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "fact__text"} -->
+<p class="fact__text">Près de trois élèves sur quatre en RDC n’atteignaient pas le seuil suffisant de compétences en lecture à la fin du cycle primaire en 2019.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "fact__source"} -->
+<p class="fact__source">Source : PASEC 2019 — CONFEMEN.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "fact__links"} -->
+<p class="fact__links"><a class="ext-link" href="https://www.confemen.org/wp-content/uploads/2022/07/RapportPasec2019_Rev2022_WebOK.pdf" rel="noopener" target="_blank">Consulter la source</a></p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "article", "className": "fact", "layout": {"type": "default"}} -->
+<article class="wp-block-group fact">
+<!-- wp:paragraph {"className": "fact__num"} -->
+<p class="fact__num">Plus de 80 %</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "fact__text"} -->
+<p class="fact__text">Plus de huit élèves sur dix en RDC n’atteignent pas le seuil suffisant de compétences en mathématiques à la fin du cycle primaire.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "fact__source"} -->
+<p class="fact__source">Source : PASEC 2019 — CONFEMEN (page 85, tableau 4.8).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "fact__links"} -->
+<p class="fact__links"><a class="ext-link" href="https://www.confemen.org/wp-content/uploads/2022/07/RapportPasec2019_Rev2022_WebOK.pdf" rel="noopener" target="_blank">Consulter le rapport</a><br/>
+            Sources : <a class="ext-link" href="https://www.globalpartnership.org/fr/blog/republique-democratique-du-congo-le-chemin-vers-la-transformation-de-leducation" rel="noopener" target="_blank">Partenariat mondial pour l’éducation</a></p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "facts__why", "layout": {"type": "default"}} -->
+<div class="wp-block-group facts__why">
+<!-- wp:heading {"level": 3} -->
+<h3 class="wp-block-heading">Pourquoi investir dans la littératie et la numératie ?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>La lecture, l’écriture et les mathématiques constituent le socle de tout apprentissage. Investir dans la littératie et la numératie, c’est permettre aux élèves d’acquérir les compétences fondamentales nécessaires à la poursuite de leur parcours scolaire, à leur autonomie et à leur participation active à la société.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section section--cream", "layout": {"type": "default"}} -->
+<section class="wp-block-group section section--cream">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className": "grid-2 te-s5", "layout": {"type": "default"}} -->
+<div class="wp-block-group grid-2 te-s5">
+<!-- wp:group {"className": "card card--photo", "layout": {"type": "default"}} -->
+<div class="wp-block-group card card--photo">
+<!-- wp:html -->
+<img alt="Photo d’illustration : élèves attentifs dans une salle de classe" class="card__photo" src="https://images.unsplash.com/photo-1473649085228-583485e6e4d7?auto=format&amp;fit=crop&amp;w=1200&amp;q=75"/>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group card__body">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Notre mission</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Améliorer la littératie et la numératie dans les écoles, avec une attention particulière accordée aux écoles vulnérables, par le développement professionnel des enseignants, l’organisation d’activités éducatives pour les élèves, le soutien à des environnements propices à l’apprentissage, l’implication des communautés et le suivi des actions mises en œuvre.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "card card--photo", "layout": {"type": "default"}} -->
+<div class="wp-block-group card card--photo">
+<!-- wp:html -->
+<img alt="Photo d’illustration : élèves en train d’écrire en classe" class="card__photo" src="https://images.unsplash.com/photo-1567057420215-0afa9aa9253a?auto=format&amp;fit=crop&amp;w=1200&amp;q=75"/>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group card__body">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Notre vision</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Des écoles où les enseignants sont compétents, confiants et accompagnés, où les élèves terminent le cycle primaire avec de solides compétences en lecture, écriture et numératie, et où les communautés deviennent actrices du changement éducatif.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section section--green-accent section--photo-bg te-s6", "layout": {"type": "default"}} -->
+<section class="wp-block-group section section--green-accent section--photo-bg te-s6">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className": "section__head", "layout": {"type": "default"}} -->
+<div class="wp-block-group section__head">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Ce que nous faisons</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "section__intro"} -->
+<p class="section__intro">Nous considérons l’école comme un écosystème d’apprentissage : enseignants, élèves, direction, familles et communauté y jouent tous un rôle. Nos actions s’articulent autour de cinq domaines complémentaires.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "grid-5", "layout": {"type": "default"}} -->
+<div class="wp-block-group grid-5">
+<!-- wp:group {"className": "card card--topic", "layout": {"type": "default"}} -->
+<div class="wp-block-group card card--topic">
+<!-- wp:html -->
+<div class="card__cover"><img alt="" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/09/learning3-edited.jpeg"/><h3>Enseignants</h3></div>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group card__body">
+<!-- wp:paragraph -->
+<p>Formations, échanges de pratiques et coaching pédagogique pour renforcer l’enseignement de la lecture, de l’écriture et des mathématiques.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "card card--topic", "layout": {"type": "default"}} -->
+<div class="wp-block-group card card--topic">
+<!-- wp:html -->
+<div class="card__cover"><img alt="" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/08/featured-image-7.jpg"/><h3>Élèves</h3></div>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group card__body">
+<!-- wp:paragraph -->
+<p>Projets de lecture, d’écriture et de numératie adaptés au niveau, aux besoins et au rythme des élèves.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "card card--topic", "layout": {"type": "default"}} -->
+<div class="wp-block-group card card--topic">
+<!-- wp:html -->
+<div class="card__cover"><img alt="" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/09/STEMinside.jpeg"/><h3>Environnement scolaire</h3></div>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group card__body">
+<!-- wp:paragraph -->
+<p>Matériels didactiques, coins de lecture et espaces d’apprentissage adaptés aux réalités des écoles.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "card card--topic", "layout": {"type": "default"}} -->
+<div class="wp-block-group card card--topic">
+<!-- wp:html -->
+<div class="card__cover"><img alt="" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/09/learningOutside2.jpeg"/><h3>Direction et administration</h3></div>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group card__body">
+<!-- wp:paragraph -->
+<p>Renforcement des compétences des responsables scolaires en gestion, organisation, leadership et suivi pédagogique.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "card card--topic", "layout": {"type": "default"}} -->
+<div class="wp-block-group card card--topic">
+<!-- wp:html -->
+<div class="card__cover"><img alt="" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/09/AllcommunityPresentation.jpeg"/><h3>Parents et communauté</h3></div>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "card__body", "layout": {"type": "default"}} -->
+<div class="wp-block-group card__body">
+<!-- wp:paragraph -->
+<p>Dialogue école-famille, lecture à la maison et mobilisation communautaire autour de la réussite des enfants.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className": "mt-2 te-s7"} -->
+<p class="mt-2 te-s7"><a class="btn" href="/nos-programmes/">Découvrir nos programmes</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "kids-band", "layout": {"type": "default"}} -->
+<section class="wp-block-group kids-band">
+<!-- wp:group {"className": "container kids-band__text", "layout": {"type": "default"}} -->
+<div class="wp-block-group container kids-band__text">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Chaque enfant, quel que soit son milieu, doit pouvoir apprendre à lire, à écrire et à compter conformément aux attentes de son niveau scolaire, voire au-delà.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "kids-band__motto"} -->
+<p class="kids-band__motto">Apprenons ensemble · Enseignons mieux · Transformons nos classes · Impactons nos communautés</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<img alt="Illustration : des enfants souriants en uniforme scolaire, avec des livres et des jouets éducatifs, sur une pelouse" class="kids-band__img" loading="lazy" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/enfants-pelouse.webp"/>
+<!-- /wp:html -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "className": "section section--cream", "layout": {"type": "default"}} -->
+<section class="wp-block-group section section--cream">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className": "section__head", "layout": {"type": "default"}} -->
+<div class="wp-block-group section__head">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Réflexions & Actualités</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className": "section__intro"} -->
+<p class="section__intro">Cet espace partagera des réflexions éducatives, des expériences et des stratégies pratiques pour renforcer l’enseignement et l’apprentissage. Au fur et à mesure du développement de Toyekola Elongo, nous y partagerons les leçons apprises et les histoires issues du terrain.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "posts-feed posts-feed--demo", "layout": {"type": "default"}} -->
+<div class="wp-block-group posts-feed posts-feed--demo">
+<!-- wp:html -->
+<a class="post-card2" href="/blog/">
+<div class="post-card2__img"><img alt="" src="https://toyekolaelongo.org/wp-content/uploads/2026/09/STEMoutside.jpeg"/></div>
+<div class="post-card2__body">
+<span class="post-tag post-tag--activites">Activités</span>
+<h3>Titre de l’activité (exemple)</h3>
+<p>Ici, un court résumé de l’activité : où elle s’est déroulée, avec qui, et ce que les participants en retiennent.</p>
+<span class="post-meta">Par [Auteur] · [Date]</span>
+</div>
+</a>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<a class="post-card2" href="/blog/">
+<div class="post-card2__img"><img alt="" src="https://toyekolaelongo.org/wp-content/uploads/2026/09/learning3.jpeg"/></div>
+<div class="post-card2__body">
+<span class="post-tag post-tag--articles">Articles</span>
+<h3>Titre d’un article de réflexion (exemple)</h3>
+<p>Ici, l’introduction d’un article sur une pratique pédagogique, une ressource ou une idée à partager.</p>
+<span class="post-meta">Par [Auteur] · [Date] · 5 min de lecture</span>
+</div>
+</a>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<a class="post-card2" href="/blog/">
+<div class="post-card2__img post-card2__img--video">
+<img alt="" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/engagement-lecture-poster.webp"/>
+<span aria-hidden="true" class="play"><svg fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg></span>
+</div>
+<div class="post-card2__body">
+<span class="post-tag post-tag--medias">Photos &amp; vidéos</span>
+<h3>Titre d’une vidéo (exemple)</h3>
+<p>Ici, une courte vidéo ou une galerie de photos, avec une phrase pour la présenter.</p>
+<span class="post-meta">[Date] · Vidéo · 1 min</span>
+</div>
+</a>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className": "mt-2 te-s7"} -->
+<p class="mt-2 te-s7"><a class="btn btn--outline" href="/blog/">Voir tout</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<section class="section" hidden="">
+<div class="container">
+<div class="section__head" style="text-align:center">
+<h2>Nos actions en chiffres</h2>
+<p class="section__intro center">Données vérifiées au [date].</p>
+</div>
+<div class="grid-cards" style="text-align:center">
+<div class="stat"><p class="stat__num">—</p><p class="stat__label">Écoles accompagnées</p></div>
+<div class="stat"><p class="stat__num">—</p><p class="stat__label">Enseignants formés</p></div>
+<div class="stat"><p class="stat__num">—</p><p class="stat__label">Élèves touchés</p></div>
+<div class="stat"><p class="stat__num">—</p><p class="stat__label">Communautés engagées</p></div>
+</div>
+</div>
+</section>
+<!-- /wp:html -->
+
+<!-- wp:group {"tagName": "section", "className": "section section--cta-kid", "layout": {"type": "default"}} -->
+<section class="wp-block-group section section--cta-kid">
+<!-- wp:group {"className": "container", "layout": {"type": "default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className": "cta-kid", "layout": {"type": "default"}} -->
+<div class="wp-block-group cta-kid">
+<!-- wp:html -->
+<div aria-hidden="true" class="cta-kid__bg"><img alt="" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/vagues-cta.webp"/></div>
+<!-- /wp:html -->
+
+<!-- wp:group {"className": "cta-kid__text", "layout": {"type": "default"}} -->
+<div class="wp-block-group cta-kid__text">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Apprenons ensemble</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Vous êtes une école, un enseignant, un professionnel de l’éducation, une organisation ou vous souhaitez contribuer à notre initiative ?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className": "te-s8"} -->
+<p class="te-s8">Échangeons et construisons ensemble des solutions pour une éducation de qualité.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<a class="btn btn--light mt-2" href="/contact/">Nous contacter</a>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<div class="cta-kid__visual">
+<img alt="Illustration : une écolière souriante lisant un livre" src="https://toyekolaelongo.org/wp-content/uploads/2026/12/fillette-lecture.webp"/>
+</div>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
